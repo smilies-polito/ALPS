@@ -1,93 +1,175 @@
-# ALPS
+# ALPS: A Landscape of Patch-seq Spiking dynamics
 
+Dynamic regimes of intrinsic excitability within inhibitory neuron types.
 
+Code, results and figures for the paper
 
-## Getting started
+> **Same Type, Different Excitability: Dynamic Electrophysiological Features and Transcriptomes
+> Reveal Intrinsic Excitability Regimes within Inhibitory Neuron Types**
+> L. Martini et al. (citation in `CITATION.cff`)
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Patch-seq records the electrophysiological response and the transcriptome of the same neuron.
+On 4,435 mouse visual-cortex interneurons (Allen Institute, Gouwens et al. 2020), ALPS
+describes how each response evolves during a current step or ramp (return maps, Hjorth
+parameters, a spike-by-spike phase plane, spike-train time courses), clusters these features into
+dynamic regimes of intrinsic excitability, and compares neurons of the same inhibitory type
+(Pvalb, Sst, Vip, Lamp5, Sncg) that sit in different regimes, gene by gene.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+The repository reproduces every figure, table and number of the paper from the public data.
 
-## Add your files
-
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## Contents
 
 ```
-cd existing_repo
-git remote add origin https://gitlabtsgroup.polito.it/legacy-repos/bioinformatics/alps.git
-git branch -M main
-git push -uf origin main
+alps/                   the pipeline (a Python package; one module per step)
+  ephys/                  download, NWB -> .npz, ramp QC, sweep choice, dynamic features
+  clustering/             PCA embedding, UMAP, Leiden regimes
+  nss/                    first-spike (NSS) features, for the comparison with NSS
+  rna/                    AnnData, scanpy workflow, DE between regimes inside each type, GO
+  analysis/               the analyses of the Results section
+  figures/                the paper's figures and Table 2
+workflow/               one script per stage (00-09), run_all.sh, slurm/
+environment/            requirements.txt (pinned), alps.def (Apptainer), full lock file
+data/                   where the downloaded inputs go (README.md, SHA256SUMS; data not tracked)
+output/                 written by the workflow; only the published regimes and the GO-derived
+                        ion-channel gene list are tracked (they cannot be regenerated exactly)
+figures/paper/          the paper's figures (fig1-fig8) and Table 2
+docs/features.md        definitions of every dynamic feature
+tests/run_tests.sh      quick checks without data
 ```
-
-## Integrate with your tools
-
-* [Set up project integrations](https://gitlabtsgroup.polito.it/legacy-repos/bioinformatics/alps/-/settings/integrations)
-
-## Collaborate with your team
-
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
 
 ## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+Python 3.9 with the pinned packages:
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+```bash
+python3.9 -m venv .venv && source .venv/bin/activate
+pip install -r environment/requirements.txt
+export PYTHON=$PWD/.venv/bin/python
+bash tests/run_tests.sh                     # imports + synthetic checks of the feature code
+```
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+or the container (Apptainer/Singularity):
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+```bash
+apptainer build alps.sif environment/alps.def      # from inside environment/
+export PYTHON="apptainer exec --bind $PWD alps.sif python3"
+```
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+`environment/requirements-lock.txt` lists the complete environment of the original run, for
+reference.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+## Data
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+Nothing in `data/` is tracked. `workflow/00_download.sh` fetches all inputs (about 134 GB, mostly
+the NWB files) and checks them against `data/SHA256SUMS`. Sources, layout and manual download
+are described in [data/README.md](data/README.md):
 
-## License
-For open source projects, say how it is licensed.
+| Input | Source |
+|---|---|
+| NWB recordings | DANDI:000020, version 0.210913.1639 |
+| metadata, read counts | Allen Institute Patch-seq release on the NeMO archive |
+| Gene Ontology, MGI annotations | geneontology.org; the results were obtained with GO release **2026-07-26** (see the disclaimer below) |
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+`ALPS_DATA` and `ALPS_OUTPUT` move the data and output folders; `ALPS_NPZ` moves the per-sweep
+`.npz` crops (about 150 GB) to another disk.
+
+## Running
+
+Everything, in order, on one machine:
+
+```bash
+bash workflow/run_all.sh            # or: bash workflow/run_all.sh 04   (from stage 04 on)
+```
+
+On a SLURM cluster, each stage as a job that waits for the previous one:
+
+```bash
+PARTITION=<your partition> bash workflow/slurm/submit_all.sh     # FROM=04 to start later
+```
+
+`JOBS` sets the number of parallel workers (default: all cores).
+
+| Stage | Script | What it does | Main outputs | Time* |
+|---|---|---|---|---|
+| 00 | `00_download.sh` | downloads NWB, Allen metadata and counts, GO | `data/` | network |
+| 01 | `01_nwb_to_npz.sh` | per-sweep crops from the NWB files | `output/npz/` | a few hours |
+| 02 | `02_ramp_qc.sh` | QC of the ramp sweeps (nothing is moved or deleted) | `output/ephys/ramp_qc.csv` | 2 min |
+| 03 | `03_best_ramp.sh` | one ramp sweep per neuron (lowest current at the first spike) | `output/ephys/best_ramp_sweeps_per_neuron.csv` | 1 min |
+| 04 | `04_features.sh` | sweep choice (rheobase, rheo+40) and the dynamic features | `output/dynamics/full/features_*.csv`, `selection.csv`, `spikes.csv` | 5 min |
+| 05 | `05_clustering.sh` | rank-Gauss, pruning, weighting, PCA, UMAP; Leiden at k = 3-7 | `output/dynamics/full/clusters/<signal>/` | 12 min |
+| 06 | `06_nss.sh` | first-spike (NSS) features of the ramp | `output/nss/PatchSeq_EP_features_mouse.csv` | 5 min |
+| 07 | `07_rna.sh` | AnnData, scanpy QC and clustering, DE between regimes inside each type | `output/rna/` | 10 min |
+| 08 | `08_analysis.sh` | the analyses of the Results | `output/analysis/` | 30 min |
+| 09 | `09_figures.sh` | figures and Table 2 | `figures/paper/` | 1 min |
+
+\* wall time measured on the verification run (16-32 cores; stage 04 with 32). Stage 01 was not re-timed:
+it reads ~133 GB of NWB files and is limited by disk speed.
+
+## From the paper to the files
+
+Files under `figures/paper/` are tracked; files under `output/` are written by the workflow (only the
+published regimes and the ion-channel gene list are tracked).
+
+| Paper | Produced by | File |
+|---|---|---|
+| Fig. 1, feature anatomy | `alps.figures.paper` (fig1) | `figures/paper/fig1_feature_anatomy.png` |
+| Fig. 2, the five rheo+40 regimes | `alps.figures.paper` (fig2) | `figures/paper/fig2_regime_gallery.png` |
+| Fig. 3, two Sst neurons alike in standard features | `alps.figures.paper` (fig3) | `figures/paper/fig3_same_type_pair.png` |
+| Fig. 4, map of the dynamic features | `alps.figures.paper` (fig4) | `figures/paper/fig4_umap_regimes_types.png` |
+| Fig. 5, one type, several regimes | `alps.figures.paper` (fig5) | `figures/paper/fig5_type_by_regime.png` |
+| Fig. 6, DE inside each type | `alps.rna.within_type_de`, `alps.figures.paper` (fig6) | `figures/paper/fig6_de_within_type.png` |
+| Fig. 7, ion-channel genes by regime and type | `alps.figures.paper` (fig7) | `figures/paper/fig7_channel_genes.png`, `output/analysis/channels/channel_genes_by_regime_ls_rheo40_tests.csv` |
+| Fig. 8, the same contrast in two types | `alps.analysis.pairwise_de`, `alps.figures.paper` (fig8) | `figures/paper/fig8_cross_type.png` |
+| Table 1, feature groups | `alps.ephys.build_tables` | `docs/features.md` (section 3.4); columns of `output/dynamics/full/features_*.csv` (prefixes F1, F2hj, F2sp, F3, F3vec) |
+| Table 2, type x regime | `alps.figures.paper` (table2) | `figures/paper/table2_type_by_regime.csv` |
+| Windows (Methods) | `alps.analysis.window_rationale` | `output/analysis/window_rationale.json` |
+| Features defining the regimes (4.1) | `alps.analysis.feature_drivers` | `output/analysis/feature_drivers/` |
+| Variance partition (4.2) | `alps.analysis.variance_partition` | `output/analysis/nested_variance.csv` |
+| Reproducibility across stimuli (4.2) | `alps.analysis.reproducibility` | `output/analysis/reproducibility_cca.csv` |
+| Overlap with NSS and recording era (4.2) | `alps.analysis.partition_overlap` | `output/analysis/partitions/` |
+| NMI of regimes and t-types inside a type (4.3) | `alps.rna.within_type_de` | `output/rna/ephys_de/within_subclass/report.json` (`ttype_nmi`; rheo+40 k = 5 and rheobase k = 7) |
+| DE counts between regimes (4.3) | `alps.analysis.pairwise_de` | `output/analysis/pairwise_de/de_summary.csv` |
+| Channel-gene enrichment, Kv controls, era (4.3-4.4) | `alps.analysis.channel_enrichment` | `output/analysis/channels/` |
+| GO by regime and type (4.3-4.4) | `alps.analysis.cross_type` | `output/analysis/cross_type/go_*.csv` |
+| Agreement across types (4.4) | `alps.analysis.cross_type` | `output/analysis/cross_type/sign_agreement.csv`, `paper_numbers_cross_type.csv` |
+| A-type and other K subunits at threshold (4.3-4.4) | `alps.analysis.cross_type` | `output/analysis/cross_type/potassium_subunits_rheobase.csv` |
+| Signature retained inside t-types | `alps.analysis.retention` | `output/analysis/retention/retention.csv` |
+| t-type distances, cross-check with Scala et al. (Conclusions) | `alps.analysis.scala` | `output/analysis/scala_check/rna_vs_ephys_distance.csv` |
+
+## Reproducibility notes
+
+- **Determinism.** Every random step has a fixed seed (0, or a seed derived from it per
+  contrast). UMAP and Leiden also depend on the order of the neurons: stage 04 writes its
+  tables in the order of the published run whatever the number of shards
+  (`alps.ephys.build_tables.CANONICAL_SHARDS`).
+- **Published regimes.** Stage 05 recomputes the embedding and the regimes into
+  `output/dynamics/full/clusters/`. At rheobase it reproduces the published PCA, UMAP and
+  regimes exactly; at rheo+40 and on the ramp the PCA (scikit-learn's randomized SVD) differs
+  from the published one by about 0.1 % of each component's spread, which moves 36 of 4,380
+  neurons to another rheo+40 regime (ARI 0.98 for k = 5, 0.99 for k = 7). The published PC
+  scores and labels are shipped in `output/dynamics/full/clusters_published/`, and stages 07-09
+  use them by default, so that every number and figure of the paper is reproduced exactly. Set
+  `ALPS_REGIMES=computed` to run stages 07-09 on the regimes of your own stage 05.
+- **Verified.** The repository was checked by re-running it against the original outputs:
+  re-extracted `.npz` crops are identical, the ramp QC and the chosen sweeps are identical for
+  all neurons, and the expression matrix rebuilt from the NeMO files is identical. See the
+  OpenSpec change `paper-reproduction-repository` for the full record.
+- **BLAS.** OpenBLAS 0.3.20 can select wrong kernels on Intel Sapphire Rapids CPUs; the
+  analysis code stops with an error if it detects this. `export OPENBLAS_CORETYPE=Haswell`
+  avoids it.
+- **Gene Ontology (disclaimer).** All results were obtained with GO release 2026-07-26
+  (`go-basic.obo` and `mgi.gaf.gz`, checksums in `data/SHA256SUMS`). The GO release archive does
+  not keep this release, so `00_download.sh` fetches the current one. A different release can
+  change the GO enrichment results and the ion-channel gene list slightly; the list used in the
+  paper is tracked in `output/analysis/ion_channel_genes.csv`.
+- **Outputs in the repository.** The workflow writes everything to `output/`; only two things
+  are tracked, because they cannot be regenerated exactly: the published regimes
+  (`output/dynamics/full/clusters_published/`: labels, PC scores, UMAP) and the ion-channel gene
+  list built from GO release 2026-07-26 (`output/analysis/ion_channel_genes.csv`). The paper's
+  figures and Table 2 are tracked in `figures/paper/`.
+
+## License and citation
+
+Code: MIT (see `LICENSE`). Data: see the licences of DANDI:000020, the Allen Institute
+Patch-seq release and the Gene Ontology (CC BY 4.0). Please cite the paper (`CITATION.cff`) and,
+for the data, Gouwens et al. (2020), *Cell* 183:935-953.

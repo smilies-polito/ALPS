@@ -1,0 +1,6 @@
+subclass,fast-spiking,regular,transient,strongly transient,late-spiking
+Pvalb,83,2,8,7,1
+Sst,3,59,23,13,2
+Vip,1,55,26,18,1
+Lamp5,2,10,5,3,80
+Sncg,0,74,12,12,2

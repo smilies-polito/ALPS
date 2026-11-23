@@ -1,0 +1,595 @@
+gene,name,family,role,in_activity,in_complex,in_gap_junction,evidence,plasma_membrane,dataset_symbol,in_dataset,det_all,mean_all,det_Pvalb,mean_Pvalb,det_Sst,mean_Sst,det_Vip,mean_Vip,det_Lamp5,mean_Lamp5,det_Sncg,mean_Sncg,expressed
+Htr3a,5-hydroxytryptamine (serotonin) receptor 3A,5-HT3 receptor,pore,True,True,False,experimental,True,Htr3a,True,0.181,0.924,0.014,0.025,0.006,0.015,0.581,3.026,0.188,0.722,0.872,5.226,True
+Htr3b,5-hydroxytryptamine (serotonin) receptor 3B,5-HT3 receptor,pore,True,True,False,experimental,True,Htr3b,True,0.056,0.135,0.046,0.076,0.028,0.035,0.078,0.256,0.101,0.229,0.186,0.624,False
+Gria1,"glutamate receptor, ionotropic, AMPA1 (alpha 1)",AMPA receptor,pore,True,True,False,experimental,True,Gria1,True,0.999,6.923,1.0,7.154,1.0,7.338,1.0,6.51,0.989,5.748,1.0,6.434,True
+Gria2,"glutamate receptor, ionotropic, AMPA2 (alpha 2)",AMPA receptor,pore,True,True,False,experimental,True,Gria2,True,1.0,6.922,1.0,6.785,1.0,6.946,1.0,7.211,0.997,6.79,1.0,6.567,True
+Gria3,"glutamate receptor, ionotropic, AMPA3 (alpha 3)",AMPA receptor,pore,True,True,False,experimental,True,Gria3,True,0.915,5.15,0.95,5.485,0.988,6.124,0.679,2.685,0.986,5.609,0.872,3.609,True
+Gria4,"glutamate receptor, ionotropic, AMPA4 (alpha 4)",AMPA receptor,pore,True,True,False,experimental,True,Gria4,True,0.997,6.353,0.997,6.805,0.999,6.373,0.992,6.005,0.995,6.308,0.994,5.747,True
+Asic1,acid-sensing ion channel 1,ASIC (acid-sensing),pore,True,False,False,experimental,True,Asic1,True,0.683,2.355,0.608,1.805,0.62,1.858,0.927,4.148,0.533,1.618,0.948,3.814,True
+Asic2,acid-sensing ion channel 2,ASIC (acid-sensing),pore,True,False,False,experimental,True,Asic2,True,0.963,5.815,0.929,4.682,0.997,6.687,0.9,4.622,0.981,5.946,1.0,7.336,True
+Asic3,acid-sensing ion channel 3,ASIC (acid-sensing),pore,True,False,False,experimental,True,Asic3,True,0.067,0.151,0.073,0.151,0.074,0.162,0.035,0.103,0.101,0.248,0.047,0.073,False
+Asic4,acid-sensing ion channel family member 4,ASIC (acid-sensing),pore,True,False,False,computational,True,Asic4,True,0.265,0.791,0.079,0.158,0.075,0.154,0.793,2.666,0.304,0.812,0.651,2.019,True
+Asic5,acid-sensing ion channel family member 5,ASIC (acid-sensing),pore,True,False,False,experimental,True,Asic5,True,0.009,0.012,0.008,0.011,0.008,0.013,0.009,0.007,0.008,0.016,0.023,0.023,False
+Cnga1,cyclic nucleotide gated channel alpha 1,CNG (cyclic nucleotide-gated),pore,True,True,False,computational,True,Cnga1,True,0.01,0.009,0.008,0.008,0.012,0.01,0.009,0.008,0.005,0.003,0.006,0.004,False
+Cnga2,cyclic nucleotide gated channel alpha 2,CNG (cyclic nucleotide-gated),pore,True,True,False,experimental,True,Cnga2,True,0.023,0.045,0.024,0.04,0.028,0.064,0.021,0.028,0.008,0.014,0.023,0.042,False
+Cnga3,cyclic nucleotide gated channel alpha 3,CNG (cyclic nucleotide-gated),pore,True,True,False,experimental,True,Cnga3,True,0.053,0.087,0.048,0.066,0.064,0.131,0.027,0.036,0.052,0.05,0.058,0.054,False
+Cnga4,cyclic nucleotide gated channel alpha 4,CNG (cyclic nucleotide-gated),pore,True,True,False,computational,True,Cnga4,True,0.041,0.117,0.067,0.19,0.043,0.122,0.018,0.053,0.022,0.052,0.041,0.132,False
+Cngb1,cyclic nucleotide gated channel beta 1,CNG (cyclic nucleotide-gated),pore,True,True,False,experimental,True,Cngb1,True,0.227,0.196,0.197,0.155,0.242,0.216,0.233,0.191,0.212,0.201,0.227,0.202,True
+Cngb3,cyclic nucleotide gated channel beta 3,CNG (cyclic nucleotide-gated),pore,True,True,False,experimental,True,Cngb3,True,0.333,0.36,0.355,0.387,0.332,0.366,0.295,0.298,0.342,0.365,0.314,0.349,True
+Cacna2d1,"calcium channel, voltage-dependent, alpha2/delta subunit 1",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacna2d1,True,0.575,2.129,0.358,0.591,0.374,0.602,0.945,4.468,0.997,6.241,0.971,4.681,True
+Cacna2d2,"calcium channel, voltage-dependent, alpha 2/delta subunit 2",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacna2d2,True,0.674,2.565,0.967,4.111,0.918,3.504,0.154,0.373,0.166,0.303,0.355,0.837,True
+Cacna2d3,"calcium channel, voltage-dependent, alpha2/delta subunit 3",Cav (voltage-gated calcium),auxiliary,True,True,False,computational,True,Cacna2d3,True,0.883,5.361,0.574,1.707,0.996,6.812,0.997,6.557,0.793,3.943,1.0,7.145,True
+Cacna2d4,"calcium channel, voltage-dependent, alpha 2/delta subunit 4",Cav (voltage-gated calcium),auxiliary,True,True,False,computational,True,Cacna2d4,True,0.148,0.205,0.131,0.153,0.17,0.25,0.132,0.199,0.125,0.148,0.128,0.201,True
+Cacnb1,"calcium channel, voltage-dependent, beta 1 subunit",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacnb1,True,0.687,2.081,0.632,1.75,0.758,2.328,0.581,1.835,0.649,1.999,0.785,2.514,True
+Cacnb2,"calcium channel, voltage-dependent, beta 2 subunit",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacnb2,True,0.95,4.909,0.89,3.875,0.95,4.605,0.991,5.84,0.992,6.038,0.994,6.326,True
+Cacnb3,"calcium channel, voltage-dependent, beta 3 subunit",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacnb3,True,0.714,2.443,0.676,2.257,0.765,2.578,0.556,1.893,0.796,2.944,0.849,3.052,True
+Cacnb4,"calcium channel, voltage-dependent, beta 4 subunit",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacnb4,True,0.99,5.522,0.997,5.87,0.998,5.713,0.956,4.53,0.997,5.822,1.0,5.454,True
+Cacng1,"calcium channel, voltage-dependent, gamma subunit 1",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacng1,True,0.016,0.036,0.012,0.021,0.017,0.037,0.012,0.031,0.024,0.052,0.041,0.088,False
+Cacng2,"calcium channel, voltage-dependent, gamma subunit 2",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacng2,True,0.958,3.828,0.984,4.381,0.963,3.674,0.915,3.434,0.948,3.9,0.983,4.094,True
+Cacng3,"calcium channel, voltage-dependent, gamma subunit 3",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacng3,True,0.848,4.07,0.789,3.426,0.949,5.037,0.691,2.954,0.764,3.046,0.971,4.701,True
+Cacng4,"calcium channel, voltage-dependent, gamma subunit 4",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacng4,True,0.361,1.04,0.157,0.306,0.309,0.841,0.527,1.683,0.443,1.322,0.866,2.802,True
+Cacng5,"calcium channel, voltage-dependent, gamma subunit 5",Cav (voltage-gated calcium),auxiliary,True,True,False,computational,True,Cacng5,True,0.294,1.088,0.033,0.045,0.296,0.995,0.575,2.551,0.334,1.09,0.192,0.577,True
+Cacng6,"calcium channel, voltage-dependent, gamma subunit 6",Cav (voltage-gated calcium),auxiliary,False,True,False,computational,True,Cacng6,True,0.268,0.787,0.177,0.42,0.455,1.414,0.056,0.143,0.152,0.369,0.064,0.162,True
+Cacng7,"calcium channel, voltage-dependent, gamma subunit 7",Cav (voltage-gated calcium),auxiliary,True,True,False,computational,True,Cacng7,True,0.842,2.572,0.893,2.861,0.894,2.827,0.691,1.869,0.791,2.343,0.86,2.301,True
+Cacng8,"calcium channel, voltage-dependent, gamma subunit 8",Cav (voltage-gated calcium),auxiliary,True,True,False,experimental,True,Cacng8,True,0.758,2.332,0.755,2.195,0.867,2.88,0.54,1.518,0.742,2.133,0.68,1.644,True
+Cacna1a,"calcium channel, voltage-dependent, P/Q type, alpha 1A subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1a,True,0.975,5.52,0.996,6.125,1.0,5.953,0.967,4.791,0.992,5.63,0.651,1.663,True
+Cacna1b,"calcium channel, voltage-dependent, N type, alpha 1B subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1b,True,0.981,4.863,0.971,4.412,0.994,5.046,0.968,4.808,0.967,4.718,0.994,5.869,True
+Cacna1c,"calcium channel, voltage-dependent, L type, alpha 1C subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1c,True,0.99,5.651,0.982,5.212,0.995,5.945,0.983,5.409,0.992,5.632,1.0,6.11,True
+Cacna1d,"calcium channel, voltage-dependent, L type, alpha 1D subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1d,True,0.987,5.056,0.996,5.326,0.987,4.836,0.979,5.121,0.984,5.208,0.994,5.297,True
+Cacna1e,"calcium channel, voltage-dependent, R type, alpha 1E subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1e,True,0.812,3.834,0.467,1.476,0.956,5.122,0.828,3.627,0.935,4.386,0.733,2.519,True
+Cacna1f,"calcium channel, voltage-dependent, alpha 1F subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1f,True,0.053,0.115,0.054,0.112,0.055,0.109,0.046,0.107,0.06,0.151,0.047,0.115,False
+Cacna1g,"calcium channel, voltage-dependent, T type, alpha 1G subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1g,True,0.816,3.034,0.579,1.662,0.902,3.531,0.828,3.103,0.894,3.7,0.878,3.093,True
+Cacna1h,"calcium channel, voltage-dependent, T type, alpha 1H subunit",Cav (voltage-gated calcium),pore,True,True,False,computational,True,Cacna1h,True,0.371,0.903,0.256,0.413,0.262,0.452,0.665,2.235,0.321,0.617,0.82,2.633,True
+Cacna1i,"calcium channel, voltage-dependent, alpha 1I subunit",Cav (voltage-gated calcium),pore,True,True,False,computational,True,Cacna1i,True,0.401,1.004,0.439,1.11,0.485,1.269,0.283,0.648,0.152,0.208,0.488,1.325,True
+Cacna1s,"calcium channel, voltage-dependent, L type, alpha 1S subunit",Cav (voltage-gated calcium),pore,True,True,False,experimental,True,Cacna1s,True,0.117,0.172,0.1,0.139,0.123,0.161,0.126,0.246,0.109,0.162,0.11,0.19,True
+Ano1,"anoctamin 1, calcium activated chloride channel",Chloride / anion,pore,True,False,False,experimental,True,Ano1,True,0.149,0.281,0.189,0.46,0.129,0.194,0.149,0.287,0.09,0.085,0.267,0.615,True
+Ano10,anoctamin 10,Chloride / anion,pore,True,False,False,computational,True,Ano10,True,0.539,1.729,0.606,1.921,0.545,1.723,0.46,1.543,0.508,1.681,0.57,1.794,True
+Ano2,anoctamin 2,Chloride / anion,pore,True,False,False,experimental,True,Ano2,True,0.286,0.373,0.284,0.332,0.273,0.35,0.317,0.44,0.293,0.45,0.25,0.295,True
+Ano4,anoctamin 4,Chloride / anion,pore,True,False,False,computational,True,Ano4,True,0.849,4.343,0.978,5.258,0.915,4.553,0.928,5.605,0.402,1.008,0.337,0.825,True
+Ano5,anoctamin 5,Chloride / anion,pore,True,False,False,computational,True,Ano5,True,0.341,1.107,0.241,0.753,0.493,1.664,0.24,0.741,0.201,0.548,0.14,0.417,True
+Ano6,anoctamin 6,Chloride / anion,pore,True,True,False,experimental,True,Ano6,True,0.864,3.473,0.893,3.667,0.86,3.351,0.77,3.071,0.94,4.109,0.965,3.893,True
+Ano7,anoctamin 7,Chloride / anion,pore,True,False,False,computational,True,Ano7,True,0.03,0.057,0.022,0.03,0.04,0.085,0.014,0.029,0.027,0.044,0.023,0.034,False
+Ano8,anoctamin 8,Chloride / anion,pore,True,False,False,computational,True,Ano8,True,0.547,1.645,0.654,2.012,0.582,1.755,0.381,1.107,0.505,1.495,0.5,1.467,True
+Ano9,anoctamin 9,Chloride / anion,pore,True,False,False,experimental,True,Ano9,True,0.016,0.013,0.017,0.011,0.017,0.012,0.008,0.005,0.027,0.03,0.012,0.017,False
+Best1,bestrophin 1,Chloride / anion,pore,True,True,False,computational,True,Best1,True,0.088,0.184,0.094,0.165,0.107,0.24,0.056,0.122,0.057,0.124,0.076,0.157,False
+Best2,bestrophin 2,Chloride / anion,pore,True,True,False,experimental,True,Best2,True,0.042,0.046,0.041,0.037,0.044,0.053,0.035,0.035,0.057,0.062,0.023,0.023,False
+Best3,bestrophin 3,Chloride / anion,pore,True,False,False,experimental,True,Best3,True,0.036,0.054,0.041,0.081,0.039,0.049,0.026,0.029,0.038,0.072,0.029,0.026,False
+Bsnd,barttin CLCNK type accessory beta subunit,Chloride / anion,pore,True,False,False,experimental,True,Bsnd,True,0.008,0.008,0.004,0.005,0.01,0.011,0.008,0.005,0.014,0.012,0.0,0.0,False
+Clcc1,chloride channel CLIC-like 1,Chloride / anion,pore,True,False,False,experimental,False,Clcc1,True,0.674,2.356,0.712,2.43,0.709,2.468,0.549,2.0,0.66,2.329,0.698,2.446,True
+Clcn1,"chloride channel, voltage-sensitive 1",Chloride / anion,pore,True,False,False,computational,True,Clcn1,True,0.325,0.901,0.36,0.981,0.343,0.936,0.234,0.685,0.326,0.979,0.384,0.989,True
+Clcn2,"chloride channel, voltage-sensitive 2",Chloride / anion,pore,True,False,False,experimental,True,Clcn2,True,0.582,2.01,0.655,2.161,0.604,2.053,0.352,1.232,0.764,3.085,0.564,1.721,True
+Clcn3,"chloride channel, voltage-sensitive 3",Chloride / anion,pore,True,False,False,computational,True,Clcn3,True,0.985,5.133,0.991,5.211,0.995,5.263,0.963,4.924,0.97,4.908,0.988,4.933,True
+Clcn4,"chloride channel, voltage-sensitive 4",Chloride / anion,pore,True,False,False,computational,True,Clcn4-2,True,0.962,4.556,0.972,4.654,0.97,4.54,0.939,4.556,0.946,4.42,0.977,4.576,True
+Clcn5,"chloride channel, voltage-sensitive 5",Chloride / anion,pore,True,False,False,computational,True,Clcn5,True,0.695,2.211,0.662,2.095,0.774,2.566,0.563,1.6,0.666,2.111,0.715,2.234,True
+Clcn6,"chloride channel, voltage-sensitive 6",Chloride / anion,pore,True,False,False,computational,False,Clcn6,True,0.713,2.299,0.718,2.28,0.757,2.423,0.572,1.839,0.736,2.455,0.82,2.872,True
+Clcn7,"chloride channel, voltage-sensitive 7",Chloride / anion,pore,True,True,False,computational,False,Clcn7,True,0.73,2.749,0.771,2.915,0.761,2.842,0.574,2.121,0.728,2.877,0.884,3.404,True
+Clcnka,"chloride channel, voltage-sensitive Ka",Chloride / anion,pore,True,False,False,experimental,True,Clcnka,True,0.039,0.038,0.048,0.048,0.044,0.042,0.029,0.03,0.019,0.026,0.041,0.03,False
+Clcnkb,"chloride channel, voltage-sensitive Kb",Chloride / anion,pore,True,False,False,experimental,True,Clcnkb,True,0.129,0.108,0.123,0.103,0.136,0.116,0.119,0.091,0.144,0.131,0.116,0.098,True
+Clic1,chloride intracellular channel 1,Chloride / anion,pore,True,False,False,computational,True,Clic1,True,0.375,0.915,0.392,0.922,0.397,1.038,0.312,0.702,0.342,0.742,0.39,0.807,True
+Clic3,chloride intracellular channel 3,Chloride / anion,pore,True,False,False,computational,True,Clic3,True,0.048,0.106,0.046,0.103,0.052,0.119,0.029,0.069,0.079,0.146,0.047,0.098,False
+Clic4,chloride intracellular channel 4,Chloride / anion,pore,True,False,False,computational,True,Clic4,True,0.527,1.767,0.721,2.512,0.462,1.459,0.478,1.647,0.299,0.731,0.866,3.76,True
+Clic5,chloride intracellular channel 5,Chloride / anion,pore,True,False,False,computational,True,Clic5,True,0.067,0.089,0.052,0.046,0.081,0.125,0.049,0.053,0.071,0.079,0.064,0.131,False
+Clic6,chloride intracellular channel 6,Chloride / anion,pore,True,False,False,computational,True,Clic6,True,0.089,0.082,0.089,0.082,0.086,0.08,0.091,0.079,0.09,0.085,0.093,0.097,False
+Gja1,"gap junction protein, alpha 1",Chloride / anion,pore,False,False,True,experimental,True,Gja1,True,0.199,0.642,0.233,0.795,0.201,0.624,0.164,0.538,0.185,0.572,0.18,0.592,True
+Gja10,"gap junction protein, alpha 10",Chloride / anion,pore,False,False,True,experimental,True,,False,,,,,,,,,,,,,False
+Gja3,"gap junction protein, alpha 3",Chloride / anion,pore,False,False,True,computational,True,Gja3,True,0.017,0.022,0.014,0.013,0.012,0.014,0.012,0.014,0.027,0.044,0.058,0.107,False
+Gja4,"gap junction protein, alpha 4",Chloride / anion,pore,False,False,True,computational,True,Gja4,True,0.023,0.075,0.014,0.048,0.029,0.098,0.026,0.089,0.005,0.016,0.012,0.04,False
+Gja5,"gap junction protein, alpha 5",Chloride / anion,pore,False,False,True,experimental,True,Gja5,True,0.004,0.003,0.004,0.003,0.002,0.002,0.005,0.003,0.008,0.007,0.006,0.003,False
+Gja6,"gap junction protein, alpha 6",Chloride / anion,pore,False,False,True,computational,True,Gja6,True,0.03,0.058,0.034,0.064,0.02,0.036,0.033,0.059,0.046,0.104,0.058,0.123,False
+Gja8,"gap junction protein, alpha 8",Chloride / anion,pore,False,False,True,computational,True,Gja8,True,0.025,0.048,0.026,0.052,0.033,0.064,0.012,0.029,0.008,0.018,0.017,0.029,False
+Lrrc8a,leucine rich repeat containing 8A VRAC subunit A,Chloride / anion,pore,True,True,False,experimental,True,Lrrc8a,True,0.605,1.776,0.693,2.098,0.634,1.814,0.444,1.332,0.535,1.621,0.698,2.05,True
+Lrrc8b,"leucine rich repeat containing 8 family, member B",Chloride / anion,pore,True,True,False,computational,True,Lrrc8b,True,0.918,3.816,0.933,3.712,0.917,3.749,0.916,4.149,0.918,4.047,0.866,3.074,True
+Lrrc8c,"leucine rich repeat containing 8 family, member C",Chloride / anion,pore,True,True,False,experimental,True,Lrrc8c,True,0.692,2.446,0.7,2.398,0.689,2.395,0.676,2.5,0.671,2.506,0.791,2.801,True
+Lrrc8d,leucine rich repeat containing 8D,Chloride / anion,pore,True,True,False,experimental,True,Lrrc8d,True,0.803,2.844,0.852,2.883,0.842,3.041,0.621,2.087,0.845,3.3,0.89,3.08,True
+Lrrc8e,"leucine rich repeat containing 8 family, member E",Chloride / anion,pore,True,True,False,computational,True,Lrrc8e,True,0.109,0.111,0.131,0.139,0.107,0.118,0.091,0.069,0.103,0.09,0.116,0.127,True
+Ttyh1,tweety family member 1,Chloride / anion,pore,True,False,False,experimental,True,Ttyh1,True,0.901,3.695,0.899,3.566,0.929,3.848,0.843,3.496,0.861,3.593,0.953,3.796,True
+Ttyh2,tweety family member 2,Chloride / anion,pore,True,False,False,experimental,True,Ttyh2,True,0.212,0.435,0.147,0.211,0.145,0.245,0.344,0.865,0.207,0.321,0.581,1.607,True
+Ttyh3,tweety family member 3,Chloride / anion,pore,True,False,False,experimental,True,Ttyh3,True,0.893,2.941,0.883,2.77,0.931,3.107,0.83,2.806,0.861,2.855,0.919,2.91,True
+Grid1,"glutamate receptor, ionotropic, delta 1",Delta glutamate receptor,pore,True,True,False,experimental,True,Grid1,True,0.966,4.808,0.949,4.206,0.977,4.87,0.979,5.447,0.924,4.341,0.994,5.554,True
+Grid2,"glutamate receptor, ionotropic, delta 2",Delta glutamate receptor,pore,True,True,False,experimental,True,Grid2,True,0.98,5.446,0.936,3.742,0.999,6.315,0.998,6.227,0.954,3.445,1.0,6.77,True
+Scnn1a,"sodium channel, nonvoltage-gated 1 alpha",ENaC (epithelial sodium),pore,True,True,False,experimental,True,Scnn1a,True,0.049,0.111,0.048,0.088,0.046,0.107,0.029,0.057,0.103,0.291,0.017,0.022,False
+Scnn1b,"sodium channel, nonvoltage-gated 1 beta",ENaC (epithelial sodium),pore,True,True,False,experimental,True,Scnn1b,True,0.034,0.068,0.025,0.042,0.042,0.086,0.023,0.052,0.038,0.074,0.035,0.074,False
+Scnn1g,"sodium channel, nonvoltage-gated 1 gamma",ENaC (epithelial sodium),pore,True,True,False,experimental,True,Scnn1g,True,0.021,0.026,0.022,0.027,0.022,0.027,0.015,0.024,0.027,0.026,0.017,0.02,False
+Gabra1,gamma-aminobutyric acid type A receptor subunit alpha 1,GABA-A receptor,pore,True,False,False,experimental,True,Gabra1,True,0.885,4.941,0.997,6.326,0.783,3.719,0.971,6.09,0.986,6.009,0.75,3.232,True
+Gabra2,gamma-aminobutyric acid type A receptor subunit alpha 2,GABA-A receptor,pore,True,False,False,computational,True,Gabra2,True,0.725,2.924,0.501,1.611,0.77,3.077,0.826,3.695,0.698,2.593,0.983,5.091,True
+Gabra3,gamma-aminobutyric acid type A receptor subunit alpha 3,GABA-A receptor,pore,True,False,False,experimental,True,Gabra3,True,0.772,2.905,0.811,3.042,0.889,3.677,0.575,1.787,0.524,1.403,0.831,3.079,True
+Gabra4,gamma-aminobutyric acid type A receptor subunit alpha 4,GABA-A receptor,pore,True,True,False,computational,True,Gabra4,True,0.747,3.354,0.938,4.465,0.629,2.705,0.68,2.814,0.943,4.742,0.82,3.368,True
+Gabra5,gamma-aminobutyric acid type A receptor subunit alpha 5,GABA-A receptor,pore,True,False,False,experimental,True,Gabra5,True,0.417,1.271,0.457,1.275,0.351,0.922,0.341,1.012,0.78,3.431,0.337,0.798,True
+Gabra6,gamma-aminobutyric acid type A receptor subunit alpha 6,GABA-A receptor,pore,True,False,False,experimental,True,Gabra6,True,0.005,0.006,0.008,0.013,0.005,0.004,0.0,0.0,0.008,0.01,0.006,0.008,False
+Gabrb1,gamma-aminobutyric acid type A receptor subunit beta 1,GABA-A receptor,pore,True,False,False,computational,True,Gabrb1,True,0.952,4.901,0.963,4.425,0.921,4.697,0.985,5.36,0.984,5.508,1.0,5.955,True
+Gabrb2,gamma-aminobutyric acid type A receptor subunit beta 2,GABA-A receptor,pore,True,False,False,experimental,True,Gabrb2,True,0.926,5.118,0.999,6.113,0.847,4.114,0.982,5.674,0.997,6.552,0.936,4.559,True
+Gabrb3,"GABRB3, gamma-aminobutyric acid type A receptor subunit beta 3",GABA-A receptor,pore,True,True,False,experimental,True,Gabrb3,True,0.992,5.635,0.987,5.445,0.994,5.619,0.989,5.718,0.995,5.924,1.0,5.715,True
+Gabrd,"gamma-aminobutyric acid (GABA) A receptor, subunit delta",GABA-A receptor,pore,True,False,False,experimental,True,Gabrd,True,0.587,2.53,0.971,4.989,0.49,1.881,0.338,1.091,0.829,3.708,0.157,0.306,True
+Gabre,"gamma-aminobutyric acid (GABA) A receptor, subunit epsilon",GABA-A receptor,pore,True,False,False,computational,True,Gabre,True,0.009,0.014,0.004,0.01,0.014,0.02,0.003,0.004,0.011,0.018,0.012,0.014,False
+Gabrg1,gamma-aminobutyric acid type A receptor subunit gamma 1,GABA-A receptor,pore,True,False,False,computational,True,Gabrg1,True,0.288,0.784,0.252,0.539,0.372,1.204,0.195,0.341,0.166,0.3,0.343,0.94,True
+Gabrg2,"gamma-aminobutyric acid type A receptor, subunit gamma 2",GABA-A receptor,pore,True,True,False,experimental,True,Gabrg2,True,0.932,4.518,0.984,5.262,0.901,4.003,0.962,5.194,0.899,4.131,0.942,4.098,True
+Gabrg3,"gamma-aminobutyric acid type A receptor, subunit gamma 3",GABA-A receptor,pore,True,False,False,experimental,True,Gabrg3,True,0.942,5.744,0.997,7.004,0.878,4.591,0.986,6.225,0.995,6.99,0.994,6.102,True
+Gabrp,gamma-aminobutyric acid type A receptor subunit pi,GABA-A receptor,pore,True,False,False,computational,True,Gabrp,True,0.075,0.08,0.068,0.06,0.073,0.085,0.082,0.082,0.087,0.103,0.058,0.06,False
+Gabrq,gamma-aminobutyric acid type A receptor subunit theta,GABA-A receptor,pore,True,False,False,computational,True,Gabrq,True,0.035,0.094,0.013,0.018,0.058,0.172,0.02,0.057,0.016,0.023,0.029,0.06,False
+Gabrr1,gamma-aminobutyric acid type A receptor subunit rho 1,GABA-A receptor,pore,True,False,False,experimental,True,Gabrr1,True,0.046,0.071,0.041,0.063,0.047,0.063,0.04,0.059,0.049,0.086,0.081,0.191,False
+Gabrr2,gamma-aminobutyric acid type A receptor subunit rho 2,GABA-A receptor,pore,True,False,False,computational,True,Gabrr2,True,0.081,0.187,0.096,0.212,0.082,0.188,0.052,0.124,0.09,0.233,0.093,0.201,False
+Gabrr3,gamma-aminobutyric acid type A receptor subunit rho 3,GABA-A receptor,pore,True,False,False,computational,True,Gabrr3,True,0.059,0.074,0.072,0.109,0.06,0.073,0.041,0.04,0.06,0.075,0.058,0.056,False
+Gjb1,"gap junction protein, beta 1",Gap junction,pore,False,False,True,computational,True,Gjb1,True,0.086,0.121,0.075,0.079,0.105,0.159,0.064,0.093,0.071,0.084,0.093,0.14,False
+Gjb2,"gap junction protein, beta 2",Gap junction,pore,False,False,True,experimental,True,Gjb2,True,0.017,0.041,0.013,0.03,0.019,0.042,0.014,0.034,0.016,0.041,0.041,0.112,False
+Gjb3,"gap junction protein, beta 3",Gap junction,pore,False,False,True,computational,True,Gjb3,True,0.007,0.011,0.009,0.012,0.005,0.007,0.008,0.014,0.008,0.021,0.006,0.007,False
+Gjb4,"gap junction protein, beta 4",Gap junction,pore,False,False,True,experimental,True,Gjb4,True,0.047,0.038,0.05,0.04,0.053,0.042,0.035,0.028,0.038,0.029,0.041,0.034,False
+Gjb5,"gap junction protein, beta 5",Gap junction,pore,False,False,True,computational,True,,False,,,,,,,,,,,,,False
+Gjb6,"gap junction protein, beta 6",Gap junction,pore,False,False,True,computational,True,Gjb6,True,0.201,0.752,0.219,0.808,0.226,0.844,0.164,0.65,0.152,0.548,0.163,0.537,True
+Gjc1,"gap junction protein, gamma 1",Gap junction,pore,True,False,True,experimental,True,Gjc1,True,0.06,0.126,0.087,0.186,0.07,0.163,0.027,0.038,0.03,0.039,0.047,0.066,False
+Gjc2,"gap junction protein, gamma 2",Gap junction,pore,False,False,True,experimental,True,Gjc2,True,0.054,0.15,0.054,0.153,0.065,0.174,0.027,0.075,0.065,0.186,0.041,0.107,False
+Gjc3,"gap junction protein, gamma 3",Gap junction,pore,False,False,True,computational,True,Gjc3,True,0.091,0.262,0.097,0.274,0.104,0.306,0.061,0.178,0.084,0.213,0.064,0.184,False
+Gjd2,"gap junction protein, delta 2",Gap junction,pore,False,False,True,computational,True,Gjd2,True,0.273,0.689,0.326,0.811,0.212,0.504,0.311,0.873,0.209,0.474,0.564,1.522,True
+Gjd3,"gap junction protein, delta 3",Gap junction,pore,True,False,True,experimental,True,Gjd3,True,0.032,0.072,0.026,0.052,0.045,0.099,0.015,0.042,0.022,0.06,0.029,0.07,False
+Gjd4,"gap junction protein, delta 4",Gap junction,pore,False,False,True,computational,True,Gjd4,True,0.209,0.349,0.182,0.275,0.229,0.415,0.187,0.31,0.212,0.312,0.221,0.354,True
+Gje1,"gap junction protein, epsilon 1",Gap junction,pore,False,False,True,computational,True,Gje1,True,0.003,0.004,0.005,0.006,0.003,0.004,0.002,0.001,0.0,0.0,0.012,0.008,False
+Panx1,pannexin 1,Gap junction,pore,True,False,True,experimental,True,Panx1,True,0.496,1.665,0.442,1.411,0.563,1.906,0.406,1.457,0.383,1.176,0.727,2.451,True
+Panx2,pannexin 2,Gap junction,pore,False,False,True,computational,True,Panx2,True,0.626,1.652,0.663,1.679,0.674,1.79,0.508,1.397,0.538,1.415,0.663,1.824,True
+Panx3,pannexin 3,Gap junction,pore,True,False,True,experimental,True,Panx3,True,0.01,0.012,0.005,0.006,0.009,0.013,0.02,0.019,0.014,0.01,0.0,0.0,False
+Glra1,"glycine receptor, alpha 1 subunit",Glycine receptor,pore,True,True,False,experimental,True,Glra1,True,0.18,0.381,0.138,0.227,0.179,0.375,0.257,0.649,0.174,0.336,0.093,0.174,True
+Glra2,"glycine receptor, alpha 2 subunit",Glycine receptor,pore,True,False,False,experimental,True,Glra2,True,0.438,1.501,0.455,1.468,0.347,0.996,0.725,3.176,0.212,0.44,0.587,2.087,True
+Glra3,"glycine receptor, alpha 3 subunit",Glycine receptor,pore,True,True,False,computational,True,Glra3,True,0.197,0.46,0.134,0.216,0.263,0.775,0.14,0.174,0.171,0.283,0.18,0.255,True
+Glra4,"glycine receptor, alpha 4 subunit",Glycine receptor,pore,True,False,False,experimental,True,Glra4,True,0.009,0.017,0.001,0.003,0.009,0.015,0.012,0.03,0.016,0.022,0.012,0.025,False
+Glrb,"glycine receptor, beta subunit",Glycine receptor,pore,True,True,False,experimental,True,Glrb,True,0.966,4.907,0.986,5.247,0.979,4.945,0.951,4.938,0.899,4.181,0.977,4.578,True
+Pex5l,peroxisomal biogenesis factor 5-like,HCN (hyperpolarisation-activated),auxiliary,True,True,False,computational,False,Pex5l,True,0.858,3.297,0.856,3.085,0.897,3.657,0.787,2.819,0.848,3.233,0.797,2.954,True
+Hcn1,hyperpolarization activated cyclic nucleotide gated potassium channel 1,HCN (hyperpolarisation-activated),pore,True,True,False,experimental,True,Hcn1,True,0.983,5.769,0.999,6.612,0.975,5.424,0.979,5.594,0.995,6.231,0.988,4.944,True
+Hcn2,"hyperpolarization-activated, cyclic nucleotide-gated K+ 2",HCN (hyperpolarisation-activated),pore,True,True,False,computational,True,Hcn2,True,0.799,2.511,0.92,3.2,0.81,2.447,0.676,2.053,0.709,2.211,0.826,2.4,True
+Hcn3,"hyperpolarization-activated, cyclic nucleotide-gated K+ 3",HCN (hyperpolarisation-activated),pore,True,True,False,experimental,True,Hcn3,True,0.526,1.716,0.526,1.603,0.59,1.956,0.434,1.465,0.405,1.213,0.605,2.143,True
+Hcn4,"hyperpolarization-activated, cyclic nucleotide-gated K+ 4",HCN (hyperpolarisation-activated),pore,True,True,False,experimental,True,Hcn4,True,0.132,0.309,0.048,0.075,0.145,0.342,0.169,0.427,0.13,0.295,0.267,0.697,True
+Itpr1,"inositol 1,4,5-trisphosphate receptor 1",Intracellular calcium release,pore,True,False,False,experimental,True,Itpr1,True,0.81,3.436,0.974,5.257,0.833,3.182,0.49,1.201,0.957,5.049,0.785,2.845,True
+Itpr2,"inositol 1,4,5-triphosphate receptor 2",Intracellular calcium release,pore,True,False,False,experimental,True,Itpr2,True,0.438,0.991,0.548,1.425,0.372,0.753,0.473,1.049,0.399,0.868,0.5,1.206,True
+Itpr3,"inositol 1,4,5-triphosphate receptor 3",Intracellular calcium release,pore,True,False,False,experimental,True,Itpr3,True,0.078,0.095,0.081,0.083,0.078,0.093,0.087,0.128,0.06,0.089,0.052,0.051,False
+Ryr1,"ryanodine receptor 1, skeletal muscle",Intracellular calcium release,pore,True,True,False,experimental,True,Ryr1,True,0.207,0.36,0.262,0.588,0.179,0.258,0.187,0.29,0.188,0.259,0.337,0.803,True
+Ryr2,"ryanodine receptor 2, cardiac",Intracellular calcium release,pore,True,True,False,experimental,True,Ryr2,True,0.98,5.245,0.946,4.756,0.998,5.795,0.962,4.508,0.995,5.038,1.0,5.872,True
+Ryr3,ryanodine receptor 3,Intracellular calcium release,pore,True,True,False,experimental,True,Ryr3,True,0.633,2.091,0.43,0.791,0.695,2.527,0.735,2.929,0.688,2.019,0.512,1.105,True
+Kcnk1,"potassium channel, subfamily K, member 1",K2P (two-pore leak),pore,True,True,False,experimental,True,Kcnk1,True,0.818,3.344,0.933,4.168,0.801,3.091,0.795,3.42,0.685,2.636,0.826,3.116,True
+Kcnk10,"potassium channel, subfamily K, member 10",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk10,True,0.428,1.211,0.43,1.132,0.582,1.831,0.274,0.632,0.193,0.305,0.128,0.235,True
+Kcnk12,"potassium channel, subfamily K, member 12",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk12,True,0.568,1.894,0.776,2.769,0.728,2.464,0.132,0.307,0.459,1.348,0.174,0.354,True
+Kcnk13,"potassium channel, subfamily K, member 13",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk13,True,0.283,0.701,0.177,0.295,0.305,0.741,0.155,0.252,0.576,2.003,0.419,1.153,True
+Kcnk15,"potassium channel, subfamily K, member 15",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk15,True,0.029,0.062,0.052,0.115,0.028,0.065,0.009,0.01,0.027,0.069,0.012,0.008,False
+Kcnk16,"potassium channel, subfamily K, member 16",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk16,True,0.003,0.002,0.004,0.004,0.002,0.001,0.002,0.002,0.005,0.004,0.0,0.0,False
+Kcnk18,"potassium channel, subfamily K, member 18",K2P (two-pore leak),pore,True,False,False,experimental,True,Kcnk18,True,0.028,0.05,0.025,0.046,0.035,0.066,0.023,0.033,0.016,0.025,0.012,0.024,False
+Kcnk2,"potassium channel, subfamily K, member 2",K2P (two-pore leak),pore,True,True,False,experimental,True,Kcnk2,True,0.669,2.17,0.645,1.899,0.808,2.939,0.543,1.578,0.505,1.291,0.401,0.79,True
+Kcnk3,"potassium channel, subfamily K, member 3",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk3,True,0.72,2.442,0.945,3.703,0.77,2.49,0.53,1.71,0.524,1.549,0.424,1.132,True
+Kcnk4,"potassium channel, subfamily K, member 4",K2P (two-pore leak),pore,True,True,False,computational,True,Kcnk4,True,0.193,0.523,0.193,0.489,0.208,0.565,0.142,0.395,0.193,0.56,0.244,0.632,True
+Kcnk5,"potassium channel, subfamily K, member 5",K2P (two-pore leak),pore,True,False,False,experimental,True,Kcnk5,True,0.02,0.021,0.016,0.02,0.023,0.024,0.009,0.008,0.035,0.033,0.023,0.019,False
+Kcnk6,"potassium inwardly-rectifying channel, subfamily K, member 6",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk6,True,0.063,0.131,0.06,0.114,0.068,0.166,0.059,0.103,0.06,0.092,0.058,0.088,False
+Kcnk7,"potassium channel, subfamily K, member 7",K2P (two-pore leak),pore,True,False,False,computational,True,Kcnk7,True,0.015,0.034,0.016,0.037,0.018,0.04,0.015,0.03,0.011,0.025,0.006,0.018,False
+Kcnk9,"potassium channel, subfamily K, member 9",K2P (two-pore leak),pore,True,False,False,experimental,True,Kcnk9,True,0.316,1.035,0.075,0.181,0.219,0.617,0.525,1.779,0.584,1.977,0.901,3.717,True
+Kcnmb1,"potassium large conductance calcium-activated channel, subfamily M, beta member 1",KCa / KNa (calcium- or sodium-activated K),auxiliary,True,True,False,experimental,True,Kcnmb1,True,0.018,0.034,0.001,0.001,0.033,0.071,0.006,0.006,0.016,0.015,0.012,0.007,False
+Kcnmb2,"potassium large conductance calcium-activated channel, subfamily M, beta member 2",KCa / KNa (calcium- or sodium-activated K),auxiliary,True,True,False,computational,True,Kcnmb2,True,0.901,5.141,0.996,6.181,0.884,4.932,0.945,5.391,0.929,5.294,0.442,1.488,True
+Kcnmb3,"potassium large conductance calcium-activated channel, subfamily M, beta member 3",KCa / KNa (calcium- or sodium-activated K),auxiliary,True,True,False,computational,True,Kcnmb3,True,0.188,0.343,0.246,0.5,0.183,0.333,0.157,0.25,0.136,0.209,0.209,0.358,True
+Kcnmb4,"potassium large conductance calcium-activated channel, subfamily M, beta member 4",KCa / KNa (calcium- or sodium-activated K),auxiliary,True,True,False,experimental,True,Kcnmb4,True,0.628,2.077,0.529,1.55,0.788,2.795,0.47,1.596,0.427,1.143,0.68,1.891,True
+Kcnma1,"potassium large conductance calcium-activated channel, subfamily M, alpha member 1",KCa / KNa (calcium- or sodium-activated K),pore,True,True,False,experimental,True,Kcnma1,True,0.994,6.202,0.999,6.859,1.0,6.613,0.983,5.406,0.992,5.353,0.994,4.8,True
+Kcnn1,"potassium intermediate/small conductance calcium-activated channel, subfamily N, member 1",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,computational,True,Kcnn1,True,0.163,0.457,0.176,0.489,0.154,0.412,0.186,0.567,0.12,0.341,0.203,0.606,True
+Kcnn2,"potassium intermediate/small conductance calcium-activated channel, subfamily N, member 2",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,experimental,True,Kcnn2,True,0.867,3.917,0.898,3.572,0.759,2.714,0.971,5.227,0.995,6.126,1.0,6.271,True
+Kcnn3,"potassium intermediate/small conductance calcium-activated channel, subfamily N, member 3",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,computational,True,Kcnn3,True,0.757,1.435,0.721,0.85,0.756,1.528,0.705,1.106,0.872,2.341,0.843,2.479,True
+Kcnn4,"potassium intermediate/small conductance calcium-activated channel, subfamily N, member 4",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,experimental,True,Kcnn4,True,0.037,0.041,0.046,0.046,0.032,0.043,0.04,0.035,0.033,0.037,0.041,0.043,False
+Kcnt1,"potassium channel, subfamily T, member 1",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,computational,True,Kcnt1,True,0.841,3.304,0.948,3.987,0.95,3.958,0.437,1.022,0.905,3.58,0.86,2.86,True
+Kcnt2,"potassium channel, subfamily T, member 2",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,computational,True,Kcnt2,True,0.721,3.267,0.415,1.194,0.675,2.59,0.997,6.149,0.902,4.303,0.994,5.042,True
+Kcnu1,"potassium channel, subfamily U, member 1",KCa / KNa (calcium- or sodium-activated K),pore,True,False,False,experimental,True,Kcnu1,True,0.269,0.602,0.244,0.481,0.298,0.698,0.234,0.517,0.277,0.663,0.267,0.541,True
+Grik1,"glutamate receptor, ionotropic, kainate 1",Kainate receptor,pore,True,True,False,experimental,True,Grik1,True,0.934,5.527,0.942,5.371,0.994,6.377,0.781,3.821,0.981,6.367,0.913,4.057,True
+Grik2,"glutamate receptor, ionotropic, kainate 2 (beta 2)",Kainate receptor,pore,True,True,False,experimental,True,Grik2,True,0.997,6.86,0.996,6.687,0.999,6.979,0.994,6.507,1.0,7.233,1.0,7.368,True
+Grik3,"glutamate receptor, ionotropic, kainate 3",Kainate receptor,pore,True,True,False,experimental,True,Grik3,True,0.818,3.12,0.836,2.483,0.983,5.114,0.603,1.116,0.554,0.681,0.628,1.067,True
+Grik4,"glutamate receptor, ionotropic, kainate 4",Kainate receptor,pore,True,True,False,experimental,True,Grik4,True,0.526,1.856,0.463,1.255,0.366,1.081,0.779,3.504,0.739,2.641,0.756,3.142,True
+Grik5,"glutamate receptor, ionotropic, kainate 5 (gamma 2)",Kainate receptor,pore,True,True,False,experimental,True,Grik5,True,0.936,3.543,0.934,3.38,0.959,3.764,0.875,3.049,0.938,3.795,0.971,3.663,True
+Kcnj1,"potassium inwardly-rectifying channel, subfamily J, member 1",Kir (inward rectifier),pore,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+Kcnj10,"potassium inwardly-rectifying channel, subfamily J, member 10",Kir (inward rectifier),pore,True,False,False,experimental,True,Kcnj10,True,0.243,0.692,0.265,0.745,0.271,0.787,0.19,0.544,0.171,0.48,0.221,0.576,True
+Kcnj11,"potassium inwardly rectifying channel, subfamily J, member 11",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj11,True,0.278,0.77,0.385,1.084,0.263,0.686,0.17,0.514,0.31,0.92,0.273,0.739,True
+Kcnj12,"potassium inwardly-rectifying channel, subfamily J, member 12",Kir (inward rectifier),pore,True,False,False,computational,True,Kcnj12,True,0.335,0.901,0.505,1.464,0.254,0.583,0.384,1.194,0.334,0.892,0.157,0.267,True
+Kcnj13,"potassium inwardly-rectifying channel, subfamily J, member 13",Kir (inward rectifier),pore,True,True,False,computational,True,Kcnj13,True,0.071,0.123,0.075,0.113,0.076,0.128,0.053,0.108,0.06,0.117,0.099,0.181,False
+Kcnj14,"potassium inwardly-rectifying channel, subfamily J, member 14",Kir (inward rectifier),pore,True,False,False,computational,True,Kcnj14,True,0.086,0.2,0.105,0.23,0.085,0.204,0.053,0.11,0.092,0.262,0.145,0.316,False
+Kcnj15,"potassium inwardly-rectifying channel, subfamily J, member 15",Kir (inward rectifier),pore,True,False,False,experimental,True,Kcnj15,True,0.012,0.01,0.021,0.015,0.01,0.009,0.009,0.008,0.014,0.009,0.0,0.0,False
+Kcnj16,"potassium inwardly-rectifying channel, subfamily J, member 16",Kir (inward rectifier),pore,True,False,False,computational,True,Kcnj16,True,0.121,0.307,0.123,0.318,0.125,0.323,0.105,0.231,0.141,0.399,0.087,0.213,True
+Kcnj2,"potassium inwardly-rectifying channel, subfamily J, member 2",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj2,True,0.098,0.265,0.042,0.082,0.054,0.115,0.275,0.884,0.098,0.256,0.047,0.081,False
+Kcnj3,"potassium inwardly-rectifying channel, subfamily J, member 3",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj3,True,0.926,4.521,0.995,5.58,0.873,3.821,0.948,4.867,0.929,4.107,0.983,5.592,True
+Kcnj4,"potassium inwardly-rectifying channel, subfamily J, member 4",Kir (inward rectifier),pore,True,False,False,experimental,True,Kcnj4,True,0.37,0.89,0.599,1.527,0.315,0.711,0.178,0.372,0.508,1.352,0.273,0.622,True
+Kcnj5,"potassium inwardly-rectifying channel, subfamily J, member 5",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj5,True,0.061,0.058,0.058,0.051,0.073,0.076,0.058,0.046,0.046,0.037,0.029,0.022,False
+Kcnj6,"potassium inwardly-rectifying channel, subfamily J, member 6",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj6,True,0.857,3.544,0.942,4.101,0.784,2.919,0.865,3.786,0.91,3.888,0.988,4.94,True
+Kcnj8,"potassium inwardly-rectifying channel, subfamily J, member 8",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj8,True,0.005,0.008,0.003,0.006,0.005,0.008,0.005,0.003,0.008,0.017,0.012,0.017,False
+Kcnj9,"potassium inwardly-rectifying channel, subfamily J, member 9",Kir (inward rectifier),pore,True,True,False,experimental,True,Kcnj9,True,0.802,3.164,0.913,3.84,0.795,3.05,0.689,2.657,0.791,3.174,0.82,3.181,True
+Dpp10,dipeptidylpeptidase 10,Kv (voltage-gated potassium),auxiliary,False,True,False,experimental,True,Dpp10,True,0.984,5.736,0.986,5.386,0.985,5.855,0.982,5.96,0.992,6.158,0.953,4.302,True
+Dpp6,dipeptidylpeptidase 6,Kv (voltage-gated potassium),auxiliary,False,True,False,experimental,True,Dpp6,True,0.996,6.44,0.997,6.401,0.999,6.746,0.992,5.985,0.981,5.764,1.0,7.059,True
+Kcnab1,"potassium voltage-gated channel, shaker-related subfamily, beta member 1",Kv (voltage-gated potassium),auxiliary,True,True,False,computational,True,Kcnab1,True,0.877,4.093,0.953,5.021,0.897,4.18,0.752,3.123,0.878,3.892,0.843,3.474,True
+Kcnab2,"potassium voltage-gated channel, shaker-related subfamily, beta member 2",Kv (voltage-gated potassium),auxiliary,True,True,False,computational,True,Kcnab2,True,0.876,3.291,0.938,3.713,0.885,3.184,0.766,2.821,0.899,3.562,0.907,3.56,True
+Kcnab3,"potassium voltage-gated channel, shaker-related subfamily, beta member 3",Kv (voltage-gated potassium),auxiliary,True,True,False,computational,True,Kcnab3,True,0.63,2.45,0.952,4.382,0.598,2.085,0.457,1.734,0.514,1.856,0.413,1.22,True
+Kcne1,"potassium voltage-gated channel, Isk-related subfamily, member 1",Kv (voltage-gated potassium),auxiliary,True,True,False,experimental,True,Kcne1,True,0.005,0.009,0.003,0.002,0.008,0.018,0.0,0.0,0.0,0.0,0.017,0.015,False
+Kcne2,"potassium voltage-gated channel, Isk-related subfamily, gene 2",Kv (voltage-gated potassium),auxiliary,True,True,False,experimental,True,Kcne2,True,0.018,0.042,0.018,0.041,0.019,0.043,0.011,0.026,0.022,0.057,0.035,0.09,False
+Kcne3,"potassium voltage-gated channel, Isk-related subfamily, gene 3",Kv (voltage-gated potassium),auxiliary,True,True,False,computational,True,Kcne3,True,0.002,0.005,0.003,0.006,0.002,0.003,0.002,0.005,0.003,0.01,0.0,0.0,False
+Kcne4,"potassium voltage-gated channel, Isk-related subfamily, gene 4",Kv (voltage-gated potassium),auxiliary,True,True,False,computational,True,Kcne4,True,0.02,0.081,0.018,0.052,0.002,0.009,0.062,0.297,0.014,0.042,0.047,0.155,False
+Kcne5,potassium voltage-gated channel subfamily E regulatory subunit 5,Kv (voltage-gated potassium),auxiliary,True,True,False,computational,True,Kcne1l,True,0.021,0.066,0.021,0.066,0.017,0.054,0.021,0.072,0.024,0.077,0.017,0.065,False
+Kcnip1,Kv channel-interacting protein 1,Kv (voltage-gated potassium),auxiliary,False,True,False,experimental,True,Kcnip1,True,0.977,5.598,0.953,4.794,0.983,5.704,0.979,5.872,0.981,5.682,1.0,6.898,True
+Kcnip2,Kv channel-interacting protein 2,Kv (voltage-gated potassium),auxiliary,True,True,False,experimental,True,Kcnip2,True,0.651,2.33,0.933,4.248,0.627,1.976,0.557,1.863,0.394,1.138,0.547,1.426,True
+Kcnip3,"Kv channel interacting protein 3, calsenilin",Kv (voltage-gated potassium),auxiliary,False,True,False,experimental,True,Kcnip3,True,0.413,1.398,0.321,1.019,0.365,1.15,0.496,1.916,0.666,2.408,0.343,0.966,True
+Kcnip4,Kv channel interacting protein 4,Kv (voltage-gated potassium),auxiliary,False,True,False,experimental,True,Kcnip4,True,0.973,6.463,0.988,7.109,0.955,5.573,0.983,6.66,0.989,7.593,1.0,8.481,True
+Kcna1,"potassium voltage-gated channel, shaker-related subfamily, member 1",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcna1,True,0.822,3.517,0.965,4.844,0.848,3.458,0.632,2.53,0.81,3.238,0.692,2.471,True
+Kcna10,"potassium voltage-gated channel, shaker-related subfamily, member 10",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcna10,True,0.01,0.02,0.009,0.014,0.008,0.014,0.008,0.015,0.016,0.038,0.035,0.083,False
+Kcna2,"potassium voltage-gated channel, shaker-related subfamily, member 2",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcna2,True,0.885,3.811,0.958,4.542,0.929,4.018,0.737,2.844,0.799,3.145,0.924,3.93,True
+Kcna3,"potassium voltage-gated channel, shaker-related subfamily, member 3",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcna3,True,0.622,2.47,0.595,2.259,0.731,2.961,0.361,1.433,0.647,2.609,0.744,2.794,True
+Kcna4,"potassium voltage-gated channel, shaker-related subfamily, member 4",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcna4,True,0.298,0.982,0.114,0.316,0.293,0.941,0.385,1.385,0.505,1.725,0.43,1.323,True
+Kcna5,"potassium voltage-gated channel, shaker-related subfamily, member 5",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcna5,True,0.017,0.049,0.026,0.069,0.016,0.048,0.006,0.019,0.008,0.022,0.035,0.112,False
+Kcna6,"potassium voltage-gated channel, shaker-related, subfamily, member 6",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcna6,True,0.799,2.774,0.847,2.926,0.888,3.193,0.554,1.763,0.742,2.539,0.843,2.866,True
+Kcna7,"potassium voltage-gated channel, shaker-related subfamily, member 7",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcna7,True,0.003,0.005,0.001,0.004,0.003,0.007,0.003,0.005,0.0,0.0,0.0,0.0,False
+Kcnb1,"potassium voltage gated channel, Shab-related subfamily, member 1",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnb1,True,0.941,3.943,0.91,3.338,0.976,4.269,0.904,3.9,0.924,3.941,0.959,3.974,True
+Kcnb2,"potassium voltage gated channel, Shab-related subfamily, member 2",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnb2,True,0.901,4.482,0.89,3.955,0.904,4.403,0.947,5.739,0.804,3.352,0.965,5.157,True
+Kcnc1,"potassium voltage gated channel, Shaw-related subfamily, member 1",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnc1,True,0.985,5.172,1.0,6.168,0.987,4.801,0.962,4.863,0.981,5.167,1.0,5.338,True
+Kcnc2,"potassium voltage gated channel, Shaw-related subfamily, member 2",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnc2,True,0.943,6.123,0.999,7.529,0.999,6.906,0.89,4.686,0.728,3.49,0.907,4.606,True
+Kcnc3,"potassium voltage gated channel, Shaw-related subfamily, member 3",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnc3,True,0.809,2.321,0.952,3.377,0.772,1.963,0.755,2.146,0.734,1.917,0.895,2.417,True
+Kcnc4,"potassium voltage gated channel, Shaw-related subfamily, member 4",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnc4,True,0.412,1.36,0.256,0.726,0.531,1.787,0.17,0.522,0.69,2.544,0.384,1.147,True
+Kcnd1,"potassium voltage-gated channel, Shal-related family, member 1",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnd1,True,0.156,0.396,0.163,0.393,0.168,0.417,0.107,0.267,0.188,0.57,0.169,0.457,True
+Kcnd2,"potassium voltage-gated channel, Shal-related family, member 2",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnd2,True,0.968,5.996,0.902,4.922,0.997,6.748,0.97,5.666,0.978,6.149,0.959,5.053,True
+Kcnd3,"potassium voltage-gated channel, Shal-related family, member 3",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnd3,True,0.865,4.107,0.543,1.659,0.954,4.683,0.935,4.533,0.962,5.149,1.0,5.837,True
+Kcnf1,"potassium voltage-gated channel, subfamily F, member 1",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnf1,True,0.542,2.15,0.229,0.779,0.713,2.83,0.68,2.954,0.22,0.707,0.564,2.206,True
+Kcng1,"potassium voltage-gated channel, subfamily G, member 1",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcng1,True,0.035,0.049,0.043,0.055,0.026,0.036,0.03,0.035,0.054,0.098,0.052,0.102,False
+Kcng2,"potassium voltage-gated channel, subfamily G, member 2",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcng2,True,0.131,0.33,0.176,0.456,0.078,0.139,0.167,0.539,0.223,0.616,0.052,0.072,True
+Kcng3,"potassium voltage-gated channel, subfamily G, member 3",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcng3,True,0.442,0.741,0.461,0.795,0.438,0.725,0.377,0.561,0.554,1.113,0.36,0.379,True
+Kcng4,"potassium voltage-gated channel, subfamily G, member 4",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcng4,True,0.047,0.145,0.097,0.311,0.029,0.082,0.035,0.114,0.043,0.135,0.017,0.071,False
+Kcnh1,"potassium voltage-gated channel, subfamily H (eag-related), member 1",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnh1,True,0.823,3.43,0.908,3.933,0.752,2.839,0.852,3.775,0.818,3.409,0.983,5.273,True
+Kcnh2,"potassium voltage-gated channel, subfamily H (eag-related), member 2",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnh2,True,0.513,1.435,0.647,1.889,0.537,1.459,0.324,0.939,0.402,1.07,0.686,1.91,True
+Kcnh3,"potassium voltage-gated channel, subfamily H (eag-related), member 3",Kv (voltage-gated potassium),pore,True,False,False,experimental,True,Kcnh3,True,0.402,1.042,0.334,0.743,0.388,0.941,0.478,1.48,0.514,1.528,0.297,0.605,True
+Kcnh4,"potassium voltage-gated channel, subfamily H (eag-related), member 4",Kv (voltage-gated potassium),pore,True,False,False,computational,True,Kcnh4,True,0.115,0.282,0.055,0.086,0.179,0.48,0.04,0.073,0.09,0.191,0.14,0.328,True
+Kcnh5,"potassium voltage-gated channel, subfamily H (eag-related), member 5",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnh5,True,0.517,1.625,0.531,1.567,0.664,2.364,0.309,0.652,0.204,0.271,0.593,1.902,True
+Kcnh6,"potassium voltage-gated channel, subfamily H (eag-related), member 6",Kv (voltage-gated potassium),pore,True,False,False,computational,True,Kcnh6,True,0.542,1.014,0.59,1.141,0.55,1.038,0.53,0.951,0.418,0.73,0.576,1.117,True
+Kcnh7,"potassium voltage-gated channel, subfamily H (eag-related), member 7",Kv (voltage-gated potassium),pore,True,False,False,computational,True,Kcnh7,True,0.953,4.947,0.999,6.557,0.914,3.788,0.951,4.616,0.997,6.486,1.0,6.223,True
+Kcnh8,"potassium voltage-gated channel, subfamily H (eag-related), member 8",Kv (voltage-gated potassium),pore,True,False,False,computational,True,Kcnh8,True,0.484,0.588,0.482,0.512,0.5,0.663,0.475,0.566,0.435,0.462,0.488,0.581,True
+Kcnq1,"potassium voltage-gated channel, subfamily Q, member 1",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnq1,True,0.617,1.466,0.625,1.493,0.639,1.58,0.545,1.158,0.571,1.298,0.802,2.049,True
+Kcnq2,"potassium voltage-gated channel, subfamily Q, member 2",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnq2,True,0.969,4.497,0.967,4.487,0.981,4.598,0.945,4.294,0.962,4.54,0.977,4.358,True
+Kcnq3,"potassium voltage-gated channel, subfamily Q, member 3",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnq3,True,0.948,5.31,0.99,5.916,0.982,5.847,0.895,4.321,0.823,3.813,0.988,5.301,True
+Kcnq4,"potassium voltage-gated channel, subfamily Q, member 4",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnq4,True,0.372,1.233,0.059,0.155,0.305,0.919,0.619,2.142,0.603,2.145,0.884,3.24,True
+Kcnq5,"potassium voltage-gated channel, subfamily Q, member 5",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcnq5,True,0.9,4.786,0.953,5.036,0.799,3.212,0.994,6.32,0.995,6.909,1.0,7.258,True
+Kcns1,"K+ voltage-gated channel, subfamily S, 1",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcns1,True,0.078,0.2,0.231,0.619,0.04,0.093,0.021,0.061,0.046,0.098,0.023,0.054,False
+Kcns2,"K+ voltage-gated channel, subfamily S, 2",Kv (voltage-gated potassium),pore,True,True,False,experimental,True,Kcns2,True,0.204,0.725,0.127,0.407,0.105,0.333,0.339,1.323,0.408,1.463,0.471,1.663,True
+Kcns3,"potassium voltage-gated channel, delayed-rectifier, subfamily S, member 3",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcns3,True,0.59,2.259,0.891,3.826,0.632,2.351,0.149,0.29,0.742,2.939,0.273,0.69,True
+Kcnv1,"potassium channel, subfamily V, member 1",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnv1,True,0.121,0.362,0.087,0.234,0.123,0.37,0.131,0.403,0.095,0.279,0.25,0.807,True
+Kcnv2,"potassium channel, subfamily V, member 2",Kv (voltage-gated potassium),pore,True,True,False,computational,True,Kcnv2,True,0.02,0.046,0.022,0.044,0.024,0.059,0.011,0.029,0.014,0.028,0.017,0.039,False
+Piezo1,piezo-type mechanosensitive ion channel component 1,Mechanosensitive,pore,True,False,False,experimental,True,Piezo1,True,0.19,0.421,0.11,0.161,0.159,0.298,0.161,0.341,0.522,1.594,0.256,0.533,True
+Piezo2,piezo-type mechanosensitive ion channel component 2,Mechanosensitive,pore,True,False,False,experimental,True,Piezo2,True,0.308,0.339,0.316,0.315,0.314,0.362,0.289,0.299,0.288,0.347,0.337,0.37,True
+Tmc1,transmembrane channel-like gene family 1,Mechanosensitive,pore,True,False,False,experimental,True,Tmc1,True,0.169,0.183,0.174,0.18,0.163,0.176,0.164,0.18,0.19,0.204,0.163,0.193,True
+Tmc2,transmembrane channel-like gene family 2,Mechanosensitive,pore,True,False,False,experimental,True,Tmc2,True,0.061,0.099,0.073,0.134,0.065,0.106,0.046,0.073,0.046,0.064,0.058,0.082,False
+Tmc3,transmembrane channel-like gene family 3,Mechanosensitive,pore,True,False,False,computational,True,Tmc3,True,0.045,0.089,0.029,0.051,0.072,0.15,0.027,0.047,0.019,0.033,0.017,0.021,False
+Tmc4,transmembrane channel-like gene family 4,Mechanosensitive,pore,True,False,False,experimental,True,Tmc4,True,0.339,0.828,0.418,1.031,0.378,0.928,0.184,0.442,0.302,0.757,0.314,0.696,True
+Tmc5,transmembrane channel-like gene family 5,Mechanosensitive,pore,True,False,False,computational,True,Tmc5,True,0.066,0.098,0.059,0.07,0.064,0.089,0.05,0.096,0.111,0.195,0.076,0.114,False
+Tmc6,transmembrane channel-like gene family 6,Mechanosensitive,pore,True,False,False,computational,True,Tmc6,True,0.112,0.277,0.123,0.298,0.134,0.328,0.076,0.219,0.06,0.121,0.128,0.291,True
+Tmc7,transmembrane channel-like gene family 7,Mechanosensitive,pore,True,False,False,computational,True,Tmc7,True,0.487,1.581,0.322,0.865,0.562,1.841,0.475,1.608,0.59,2.143,0.43,1.294,True
+Tmc8,transmembrane channel-like gene family 8,Mechanosensitive,pore,True,False,False,computational,True,Tmc8,True,0.07,0.131,0.068,0.113,0.087,0.179,0.024,0.037,0.071,0.117,0.052,0.099,False
+Tmem150c,transmembrane protein 150C,Mechanosensitive,pore,True,False,False,experimental,True,Tmem150c,True,0.4,1.068,0.241,0.501,0.495,1.335,0.361,1.081,0.329,0.863,0.494,1.288,True
+Tmem63a,transmembrane protein 63a,Mechanosensitive,pore,True,False,False,experimental,True,Tmem63a,True,0.077,0.19,0.075,0.17,0.089,0.237,0.053,0.112,0.073,0.155,0.07,0.196,False
+Tmem63b,transmembrane protein 63b,Mechanosensitive,pore,True,False,False,experimental,True,Tmem63b,True,0.907,3.5,0.957,3.886,0.934,3.599,0.82,3.037,0.864,3.208,0.895,3.406,True
+Tmem63c,transmembrane protein 63c,Mechanosensitive,pore,True,False,False,experimental,True,Tmem63c,True,0.761,2.568,0.723,2.223,0.828,2.875,0.715,2.56,0.603,1.852,0.82,2.849,True
+Tmem87a,transmembrane protein 87A,Mechanosensitive,pore,True,False,False,experimental,True,Tmem87a,True,0.723,2.5,0.781,2.789,0.756,2.625,0.562,1.888,0.715,2.392,0.802,2.736,True
+Mcu,mitochondrial calcium uniporter,Mitochondrial / organellar,pore,True,True,False,experimental,False,Mcu,True,0.82,2.805,0.879,3.083,0.884,3.11,0.679,2.193,0.636,1.791,0.924,3.458,True
+Mcub,mitochondrial calcium uniporter dominant negative beta subunit,Mitochondrial / organellar,pore,False,True,False,experimental,False,Ccdc109b,True,0.128,0.272,0.087,0.112,0.143,0.368,0.078,0.096,0.16,0.344,0.273,0.578,True
+Micu1,mitochondrial calcium uptake 1,Mitochondrial / organellar,pore,False,True,False,experimental,False,Micu1,True,0.836,3.229,0.853,3.276,0.9,3.576,0.715,2.641,0.745,2.659,0.89,3.578,True
+Micu2,mitochondrial calcium uptake 2,Mitochondrial / organellar,pore,False,True,False,experimental,False,Micu2,True,0.817,3.085,0.86,3.391,0.853,3.214,0.718,2.667,0.739,2.7,0.826,2.98,True
+Micu3,"mitochondrial calcium uptake family, member 3",Mitochondrial / organellar,pore,False,True,False,computational,False,Micu3,True,0.957,4.208,0.978,4.312,0.976,4.321,0.903,3.771,0.929,4.23,0.971,4.359,True
+Tmem175,transmembrane protein 175,Mitochondrial / organellar,pore,True,False,False,experimental,False,Tmem175,True,0.762,3.027,0.792,3.114,0.786,3.072,0.63,2.548,0.807,3.362,0.831,3.372,True
+Tmem38a,transmembrane protein 38A,Mitochondrial / organellar,pore,True,False,False,experimental,False,Tmem38a,True,0.923,4.041,0.923,3.967,0.922,3.854,0.901,4.19,0.946,4.493,0.971,4.493,True
+Tmem38b,transmembrane protein 38B,Mitochondrial / organellar,pore,True,False,False,computational,False,Tmem38b,True,0.424,1.257,0.543,1.67,0.428,1.252,0.318,0.939,0.329,0.997,0.512,1.347,True
+Tpcn1,two pore channel 1,Mitochondrial / organellar,pore,True,False,False,experimental,False,Tpcn1,True,0.462,1.041,0.54,1.225,0.52,1.173,0.274,0.574,0.321,0.719,0.61,1.407,True
+Tpcn2,two pore segment channel 2,Mitochondrial / organellar,pore,True,False,False,experimental,False,Tpcn2,True,0.24,0.521,0.355,0.96,0.229,0.48,0.169,0.289,0.163,0.273,0.279,0.371,True
+Vdac1,voltage-dependent anion channel 1,Mitochondrial / organellar,pore,True,False,False,experimental,True,Vdac1,True,0.945,4.136,0.969,4.359,0.958,4.138,0.881,3.746,0.943,4.255,0.953,4.222,True
+Vdac2,voltage-dependent anion channel 2,Mitochondrial / organellar,pore,True,False,False,experimental,False,Vdac2,True,0.919,4.316,0.97,4.703,0.936,4.325,0.843,4.007,0.872,4.022,0.953,4.366,True
+Vdac3,voltage-dependent anion channel 3,Mitochondrial / organellar,pore,True,False,False,computational,False,Vdac3,True,0.918,3.878,0.961,4.216,0.933,3.869,0.854,3.579,0.861,3.65,0.965,4.088,True
+Nalf1,NALCN channel auxiliary factor 1,NALCN (sodium leak),auxiliary,True,True,False,computational,True,Fam155a,True,0.997,6.788,0.997,6.831,0.999,7.041,0.995,6.722,0.992,5.937,1.0,6.491,True
+Unc79,unc-79 homolog,NALCN (sodium leak),auxiliary,False,True,False,computational,True,Unc79,True,0.973,4.815,0.965,4.842,0.988,5.008,0.95,4.455,0.959,4.569,0.988,4.949,True
+Unc80,"unc-80, NALCN activator",NALCN (sodium leak),auxiliary,True,True,False,experimental,True,Unc80,True,0.985,5.158,0.99,5.257,0.992,5.231,0.973,5.131,0.965,4.742,1.0,5.192,True
+Nalcn,"sodium leak channel, non-selective",NALCN (sodium leak),pore,True,True,False,experimental,True,Nalcn,True,0.972,4.868,0.959,4.567,0.984,4.964,0.948,4.629,0.992,5.565,0.983,4.891,True
+Grin1,"glutamate receptor, ionotropic, NMDA1 (zeta 1)",NMDA receptor,pore,True,True,False,experimental,True,Grin1,True,0.994,5.271,0.99,5.064,0.999,5.43,0.991,5.255,0.984,5.161,1.0,5.116,True
+Grin2a,"glutamate receptor, ionotropic, NMDA2A (epsilon 1)",NMDA receptor,pore,True,True,False,experimental,True,Grin2a,True,0.929,5.579,0.849,4.659,0.975,6.202,0.933,5.168,0.984,6.703,0.75,3.405,True
+Grin2b,"glutamate receptor, ionotropic, NMDA2B (epsilon 2)",NMDA receptor,pore,True,True,False,experimental,True,Grin2b,True,1.0,6.659,1.0,6.62,1.0,6.733,1.0,6.673,1.0,6.547,1.0,6.539,True
+Grin2c,"glutamate receptor, ionotropic, NMDA2C (epsilon 3)",NMDA receptor,pore,True,True,False,experimental,True,Grin2c,True,0.13,0.394,0.169,0.475,0.123,0.373,0.105,0.352,0.092,0.296,0.163,0.481,True
+Grin2d,"glutamate receptor, ionotropic, NMDA2D (epsilon 4)",NMDA receptor,pore,True,True,False,experimental,True,Grin2d,True,0.829,2.821,0.874,2.887,0.812,2.673,0.763,2.637,0.872,3.313,0.948,3.591,True
+Grin3a,"glutamate receptor ionotropic, NMDA3A",NMDA receptor,pore,True,True,False,experimental,True,Grin3a,True,0.69,3.605,0.41,1.262,0.986,6.153,0.481,1.873,0.625,2.512,0.302,0.743,True
+Grin3b,"glutamate receptor, ionotropic, NMDA3B",NMDA receptor,pore,True,True,False,experimental,True,Grin3b,True,0.103,0.241,0.094,0.203,0.126,0.303,0.065,0.154,0.076,0.156,0.157,0.405,True
+Scn1b,"sodium channel, voltage-gated, type I, beta",Nav (voltage-gated sodium),auxiliary,False,True,False,experimental,True,Scn1b,True,0.951,3.782,0.993,4.476,0.959,3.713,0.884,3.291,0.978,3.977,0.895,2.819,True
+Scn2b,"sodium channel, voltage-gated, type II, beta",Nav (voltage-gated sodium),auxiliary,True,True,False,experimental,True,Scn2b,True,0.785,2.358,0.81,2.467,0.812,2.497,0.717,2.074,0.709,2.016,0.826,2.476,True
+Scn3b,"sodium channel, voltage-gated, type III, beta",Nav (voltage-gated sodium),auxiliary,True,True,False,experimental,True,Scn3b,True,0.64,2.569,0.254,0.843,0.812,3.331,0.597,2.386,0.658,2.634,0.942,4.02,True
+Scn4b,"sodium channel, type IV, beta",Nav (voltage-gated sodium),auxiliary,True,True,False,experimental,True,Scn4b,True,0.09,0.203,0.197,0.496,0.066,0.133,0.047,0.093,0.068,0.125,0.047,0.101,False
+Scn10a,"sodium channel, voltage-gated, type X, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn10a,True,0.036,0.037,0.042,0.034,0.035,0.037,0.033,0.03,0.024,0.035,0.052,0.056,False
+Scn11a,"sodium channel, voltage-gated, type XI, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn11a,True,0.054,0.054,0.042,0.038,0.056,0.057,0.068,0.066,0.06,0.062,0.029,0.033,False
+Scn1a,"sodium channel, voltage-gated, type I, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn1a,True,0.996,5.788,0.999,6.463,0.995,5.662,0.991,5.433,1.0,5.865,1.0,5.235,True
+Scn2a,"sodium channel, voltage-gated, type II, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn2a1,True,0.993,5.545,0.988,5.047,0.998,5.702,0.988,5.593,0.986,5.669,1.0,5.978,True
+Scn3a,"sodium channel, voltage-gated, type III, alpha",Nav (voltage-gated sodium),pore,True,True,False,computational,True,Scn3a,True,0.825,3.131,0.671,2.043,0.895,3.497,0.839,3.3,0.758,2.894,0.983,4.631,True
+Scn4a,"sodium channel, voltage-gated, type IV, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn4a,True,0.032,0.038,0.028,0.025,0.033,0.043,0.027,0.028,0.049,0.065,0.017,0.017,False
+Scn5a,"sodium channel, voltage-gated, type V, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn5a,True,0.126,0.352,0.037,0.047,0.061,0.13,0.397,1.305,0.046,0.076,0.198,0.542,True
+Scn7a,"sodium channel, voltage-gated, type VII, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn7a,True,0.208,0.565,0.157,0.304,0.139,0.27,0.472,1.747,0.095,0.108,0.314,0.922,True
+Scn8a,"sodium channel, voltage-gated, type VIII, alpha",Nav (voltage-gated sodium),pore,True,True,False,experimental,True,Scn8a,True,0.993,5.162,0.997,5.64,0.996,5.192,0.983,4.82,0.989,4.907,0.994,4.761,True
+Scn9a,"sodium channel, voltage-gated, type IX, alpha",Nav (voltage-gated sodium),pore,True,True,False,computational,True,Scn9a,True,0.592,2.07,0.925,3.813,0.555,1.811,0.499,1.543,0.188,0.398,0.663,2.24,True
+Chrna1,cholinergic receptor nicotinic alpha 1 subunit,Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna1,True,0.029,0.063,0.024,0.042,0.032,0.073,0.021,0.053,0.03,0.058,0.058,0.116,False
+Chrna10,"cholinergic receptor, nicotinic, alpha polypeptide 10",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna10,True,0.003,0.005,0.004,0.007,0.003,0.006,0.0,0.0,0.005,0.004,0.0,0.0,False
+Chrna2,cholinergic receptor nicotinic alpha 2 subunit,Nicotinic acetylcholine receptor,pore,True,True,False,computational,True,Chrna2,True,0.028,0.091,0.01,0.014,0.048,0.178,0.009,0.026,0.019,0.032,0.017,0.056,False
+Chrna3,"cholinergic receptor, nicotinic, alpha polypeptide 3",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna3,True,0.074,0.215,0.016,0.027,0.01,0.015,0.175,0.546,0.087,0.234,0.448,1.359,False
+Chrna4,"cholinergic receptor, nicotinic, alpha polypeptide 4",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna4,True,0.429,1.487,0.189,0.526,0.336,1.029,0.711,2.809,0.668,2.413,0.703,2.7,True
+Chrna5,"cholinergic receptor, nicotinic, alpha polypeptide 5",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna5,True,0.114,0.385,0.024,0.034,0.018,0.024,0.288,1.1,0.185,0.57,0.552,2.016,True
+Chrna6,"cholinergic receptor, nicotinic, alpha polypeptide 6",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna6,True,0.007,0.016,0.005,0.005,0.011,0.03,0.0,0.0,0.011,0.013,0.006,0.005,False
+Chrna7,"cholinergic receptor, nicotinic, alpha polypeptide 7",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna7,True,0.517,2.049,0.37,1.212,0.379,1.233,0.677,2.818,0.91,4.591,0.948,4.652,True
+Chrna9,"cholinergic receptor, nicotinic, alpha polypeptide 9",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrna9,True,0.161,0.198,0.144,0.162,0.183,0.252,0.131,0.117,0.147,0.15,0.18,0.246,True
+Chrnb1,cholinergic receptor nicotinic beta 1 subunit,Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrnb1,True,0.377,1.104,0.472,1.405,0.43,1.251,0.19,0.539,0.34,1.037,0.326,0.881,True
+Chrnb2,cholinergic receptor nicotinic beta 2 subunit,Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrnb2,True,0.419,1.246,0.468,1.35,0.41,1.194,0.4,1.299,0.359,1.077,0.535,1.556,True
+Chrnb3,"cholinergic receptor, nicotinic, beta polypeptide 3",Nicotinic acetylcholine receptor,pore,True,True,False,computational,True,Chrnb3,True,0.031,0.09,0.018,0.034,0.051,0.174,0.011,0.014,0.022,0.035,0.006,0.006,False
+Chrnb4,"cholinergic receptor, nicotinic, beta polypeptide 4",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrnb4,True,0.036,0.04,0.038,0.04,0.033,0.028,0.044,0.078,0.033,0.035,0.029,0.027,False
+Chrnd,"cholinergic receptor, nicotinic, delta polypeptide",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrnd,True,0.003,0.004,0.003,0.005,0.003,0.004,0.005,0.006,0.003,0.002,0.0,0.0,False
+Chrne,"cholinergic receptor, nicotinic, epsilon polypeptide",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,Chrne,True,0.008,0.015,0.007,0.017,0.008,0.014,0.003,0.004,0.016,0.044,0.006,0.003,False
+Chrng,"cholinergic receptor, nicotinic, gamma polypeptide",Nicotinic acetylcholine receptor,pore,True,True,False,experimental,True,,False,,,,,,,,,,,,,False
+2xchrna4-3xchrnb2_mouse,"Neuronal nicotinic acetylcholine receptor complex, 2xalpha4-3xbeta2",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+3xchrna4-2xchrnb2_mouse,"Neuronal nicotinic acetylcholine receptor complex, 3xalpha4-2xbeta2",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+Abcb8,"ATP-binding cassette, sub-family B member 8",Other / unassigned,other,False,True,False,experimental,False,Abcb8,True,0.554,1.76,0.602,1.917,0.597,1.876,0.42,1.351,0.522,1.707,0.547,1.719,True
+Abcc8,"ATP-binding cassette, sub-family C member 8",Other / unassigned,other,True,True,False,computational,True,Abcc8,True,0.454,1.465,0.598,1.999,0.394,1.203,0.259,0.839,0.633,2.194,0.698,2.293,True
+Abcc9,"ATP-binding cassette, sub-family C member 9",Other / unassigned,other,True,True,False,experimental,True,Abcc9,True,0.04,0.045,0.052,0.055,0.035,0.043,0.035,0.039,0.041,0.044,0.052,0.07,False
+Abhd12,abhydrolase domain containing 12,Other / unassigned,other,False,True,False,experimental,True,Abhd12,True,0.977,5.085,0.996,5.206,0.985,5.225,0.935,4.748,0.965,4.866,0.988,4.975,True
+Abhd6,abhydrolase domain containing 6,Other / unassigned,other,False,True,False,experimental,True,Abhd6,True,0.87,3.71,0.937,4.246,0.864,3.447,0.758,3.1,0.924,4.523,0.936,4.186,True
+Akap6,A kinase anchor protein 6,Other / unassigned,other,False,True,False,computational,True,Akap6,True,0.996,6.004,0.997,6.149,0.999,6.09,0.988,5.728,0.989,5.869,1.0,5.976,True
+Akap9,A kinase anchor protein 9,Other / unassigned,other,False,True,False,computational,True,Akap9,True,0.985,5.009,0.99,5.102,0.994,5.153,0.963,4.738,0.976,4.779,0.994,4.925,True
+Amigo1,adhesion molecule with Ig like domain 1,Other / unassigned,other,False,True,False,experimental,True,Amigo1,True,0.581,1.887,0.655,2.105,0.53,1.65,0.629,2.257,0.489,1.477,0.744,2.524,True
+Anxa6,annexin A6,Other / unassigned,other,True,False,False,computational,True,Anxa6,True,0.763,3.064,0.788,3.208,0.809,3.257,0.606,2.327,0.734,2.946,0.924,3.801,True
+Apol10a,apolipoprotein L 10A,Other / unassigned,other,True,False,False,computational,False,Apol10a,True,0.02,0.016,0.014,0.011,0.023,0.019,0.015,0.013,0.035,0.027,0.012,0.008,False
+Apol10b,apolipoprotein L 10B,Other / unassigned,other,True,False,False,computational,False,Apol10b,True,0.004,0.007,0.004,0.011,0.005,0.007,0.005,0.007,0.0,0.0,0.0,0.0,False
+Apol11a,apolipoprotein L 11a,Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+Apol11b,apolipoprotein L 11b,Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+Apol7a,apolipoprotein L 7a,Other / unassigned,other,True,False,False,computational,False,Apol7a,True,0.012,0.021,0.012,0.013,0.015,0.033,0.006,0.01,0.011,0.015,0.0,0.0,False
+Apol7b,apolipoprotein L 7b,Other / unassigned,other,True,False,False,computational,False,Apol7b,True,0.041,0.032,0.055,0.042,0.033,0.028,0.047,0.041,0.027,0.018,0.047,0.032,False
+Apol7c,apolipoprotein L 7c,Other / unassigned,other,True,False,False,computational,False,Apol7c,True,0.006,0.005,0.008,0.009,0.006,0.004,0.002,0.001,0.008,0.005,0.006,0.006,False
+Apol7e,apolipoprotein L 7e,Other / unassigned,other,True,False,False,computational,False,Apol7e,True,0.019,0.02,0.024,0.022,0.022,0.023,0.011,0.013,0.016,0.021,0.023,0.021,False
+Apol8,apolipoprotein L 8,Other / unassigned,other,True,False,False,computational,False,Apol8,True,0.135,0.372,0.203,0.561,0.161,0.441,0.055,0.146,0.076,0.243,0.041,0.097,True
+Apol9a,apolipoprotein L 9a,Other / unassigned,other,True,False,False,computational,False,Apol9a,True,0.003,0.006,0.003,0.006,0.003,0.009,0.0,0.0,0.005,0.01,0.0,0.0,False
+Apol9b,apolipoprotein L 9b,Other / unassigned,other,True,False,False,computational,False,Apol9b,True,0.012,0.023,0.02,0.045,0.011,0.025,0.011,0.009,0.003,0.002,0.012,0.007,False
+Aqp1,aquaporin 1,Other / unassigned,other,True,False,False,computational,True,Aqp1,True,0.015,0.029,0.01,0.023,0.023,0.045,0.005,0.01,0.011,0.013,0.023,0.034,False
+Aqp6,aquaporin 6,Other / unassigned,other,True,False,False,computational,True,Aqp6,True,0.02,0.05,0.003,0.002,0.001,0.002,0.096,0.262,0.005,0.004,0.0,0.0,False
+Atg5lrt,"ATP synthase, H+ transporting, mitochondrial F0 complex, subunit G, retrotransposed",Other / unassigned,other,True,True,False,computational,False,Gm5426,True,0.111,0.085,0.119,0.09,0.096,0.074,0.123,0.093,0.125,0.098,0.11,0.096,True
+Atp5f1a,ATP synthase F1 subunit alpha,Other / unassigned,other,True,True,False,experimental,True,Atp5a1,True,0.996,5.952,0.997,6.162,0.997,5.861,0.991,5.959,0.992,5.864,1.0,5.942,True
+Atp5f1b,ATP synthase F1 subunit beta,Other / unassigned,other,True,True,False,experimental,True,Atp5b,True,0.999,6.357,1.0,6.568,1.0,6.203,0.997,6.428,1.0,6.407,1.0,6.365,True
+Atp5f1c,ATP synthase F1 subunit gamma,Other / unassigned,other,True,True,False,computational,False,Atp5c1,True,0.972,5.035,0.993,5.399,0.977,4.977,0.938,4.807,0.976,4.987,0.977,4.955,True
+Atp5f1d,ATP synthase F1 subunit delta,Other / unassigned,other,True,True,False,computational,False,Atp5d,True,0.978,4.872,0.99,5.044,0.979,4.771,0.962,4.824,0.973,4.93,0.988,5.063,True
+Atp5f1e,ATP synthase F1 subunit epsilon,Other / unassigned,other,True,True,False,computational,False,Atp5e,True,0.927,3.679,0.961,3.935,0.932,3.58,0.886,3.671,0.916,3.555,0.907,3.562,True
+Atp5mc1,ATP synthase membrane subunit c locus 1,Other / unassigned,other,True,True,False,computational,False,Atp5g1,True,0.973,4.391,0.993,4.816,0.983,4.338,0.936,4.159,0.954,4.139,0.988,4.382,True
+Atp5mc2,ATP synthase membrane subunit c locus 2,Other / unassigned,other,False,True,False,computational,False,Atp5g2,True,0.74,1.779,0.781,1.86,0.741,1.728,0.67,1.682,0.728,1.833,0.808,1.982,True
+Atp5mc3,ATP synthase membrane subunit c locus 3,Other / unassigned,other,False,True,False,computational,False,Atp5g3,True,0.995,5.483,0.997,5.781,0.996,5.418,0.988,5.397,0.992,5.232,1.0,5.5,True
+Atp5me,ATP synthase membrane subunit e,Other / unassigned,other,True,True,False,computational,False,Atp5k,True,0.976,3.98,0.992,4.256,0.975,3.823,0.953,3.942,0.976,4.013,1.0,4.154,True
+Atp5mf,ATP synthase membrane subunit f,Other / unassigned,other,True,True,False,computational,False,Atp5j2,True,0.974,4.489,0.992,4.717,0.977,4.437,0.944,4.383,0.97,4.41,0.983,4.415,True
+Atp5mg,ATP synthase membrane subunit g,Other / unassigned,other,True,True,False,computational,False,Atp5l,True,0.959,3.025,0.982,3.243,0.964,2.973,0.919,2.834,0.959,3.131,0.965,2.975,True
+Atp5mj,ATP synthase membrane subunit j,Other / unassigned,other,False,True,False,computational,False,2010107E04Rik,True,0.929,4.056,0.961,4.356,0.941,4.014,0.866,3.866,0.905,3.932,0.965,3.987,True
+Atp5mk,ATP synthase membrane subunit k,Other / unassigned,other,False,True,False,computational,False,Usmg5,True,0.993,4.685,1.0,4.873,0.997,4.585,0.976,4.624,0.995,4.857,1.0,4.55,True
+Atp5pb,ATP synthase peripheral stalk-membrane subunit b,Other / unassigned,other,True,True,False,computational,False,Atp5f1,True,0.969,4.885,0.991,5.197,0.979,4.861,0.921,4.587,0.957,4.789,0.988,4.986,True
+Atp5pd,ATP synthase peripheral stalk subunit d,Other / unassigned,other,True,True,False,computational,False,Atp5h,True,0.984,4.84,0.995,5.138,0.99,4.799,0.954,4.562,0.976,4.812,1.0,4.903,True
+Atp5pf,ATP synthase peripheral stalk subunit F6,Other / unassigned,other,True,True,False,computational,False,Atp5j,True,0.985,5.113,0.991,5.345,0.988,5.02,0.97,5.061,0.976,5.056,1.0,5.149,True
+Atp5po,ATP synthase peripheral stalk subunit OSCP,Other / unassigned,other,True,True,False,computational,True,Atp5o,True,0.963,4.521,0.988,4.843,0.97,4.501,0.916,4.282,0.957,4.332,0.977,4.528,True
+Bnip1,BCL2/adenovirus E1B interacting protein 1,Other / unassigned,other,True,False,False,computational,False,Bnip1,True,0.564,1.86,0.649,2.125,0.611,1.986,0.361,1.253,0.552,1.839,0.564,1.837,True
+C2cd6,C2 calcium dependent domain containing 6,Other / unassigned,other,False,True,False,experimental,True,Als2cr11,True,0.052,0.117,0.034,0.069,0.068,0.16,0.035,0.072,0.052,0.115,0.052,0.098,False
+Cachd1,cache domain containing 1,Other / unassigned,other,True,True,False,computational,True,Cachd1,True,0.401,0.775,0.328,0.378,0.364,0.533,0.381,0.848,0.552,1.516,0.773,2.578,True
+Calm1,calmodulin 1,Other / unassigned,other,False,True,False,experimental,True,Calm1,True,1.0,6.822,1.0,6.756,1.0,6.781,1.0,6.908,1.0,6.95,1.0,6.778,True
+Calm2,calmodulin 2,Other / unassigned,other,False,True,False,experimental,True,Calm2,True,1.0,6.595,1.0,6.442,1.0,6.543,1.0,6.822,1.0,6.716,1.0,6.547,True
+Calm3,calmodulin 3,Other / unassigned,other,False,True,False,experimental,True,Calm3,True,0.976,4.409,0.99,4.426,0.977,4.352,0.96,4.506,0.959,4.27,1.0,4.639,True
+Catsper1,"cation channel, sperm associated 1",Other / unassigned,other,True,True,False,experimental,True,Catsper1,True,0.003,0.002,0.001,0.001,0.003,0.002,0.003,0.003,0.005,0.004,0.006,0.008,False
+Catsper2,"cation channel, sperm associated 2",Other / unassigned,other,True,True,False,experimental,True,Catsper2,True,0.383,0.986,0.393,1.006,0.408,1.043,0.272,0.674,0.448,1.234,0.424,1.132,True
+Catsper3,"cation channel, sperm associated 3",Other / unassigned,other,True,True,False,experimental,True,Catsper3,True,0.256,0.416,0.29,0.477,0.275,0.467,0.193,0.272,0.226,0.374,0.273,0.369,True
+Catsper4,"cation channel, sperm associated 4",Other / unassigned,other,True,True,False,experimental,True,Catsper4,True,0.018,0.023,0.025,0.031,0.015,0.018,0.009,0.016,0.022,0.03,0.029,0.035,False
+Catsperb,cation channel sperm associated auxiliary subunit beta,Other / unassigned,other,False,True,False,experimental,True,Catsperb,True,0.842,1.045,0.847,1.01,0.839,1.04,0.843,1.063,0.818,1.014,0.878,1.242,True
+Catsperd,cation channel sperm associated auxiliary subunit delta,Other / unassigned,other,False,True,False,experimental,True,Catsperd,True,0.56,0.893,0.604,1.145,0.502,0.716,0.604,0.978,0.573,0.77,0.634,1.243,True
+Catspere1,cation channel sperm associated auxiliary subunit epsilon 1,Other / unassigned,other,False,True,False,experimental,True,Gm7068,True,0.281,0.274,0.263,0.231,0.287,0.285,0.268,0.259,0.315,0.35,0.291,0.262,True
+Catspere2,cation channel sperm associated auxiliary subunit epsilon 2,Other / unassigned,other,False,True,False,computational,True,Gm16432,True,0.268,0.619,0.298,0.7,0.333,0.798,0.131,0.223,0.215,0.515,0.198,0.394,True
+Catsperg1,cation channel sperm associated auxiliary subunit gamma 1,Other / unassigned,other,False,True,False,computational,True,Catsperg1,True,0.082,0.138,0.055,0.064,0.098,0.164,0.081,0.143,0.062,0.113,0.099,0.242,False
+Catsperg2,cation channel sperm associated auxiliary subunit gamma 2,Other / unassigned,other,False,True,False,experimental,True,Catsperg2,True,0.016,0.02,0.012,0.009,0.017,0.025,0.017,0.02,0.014,0.017,0.023,0.025,False
+Catsperz,cation channel sperm associated auxiliary subunit zeta,Other / unassigned,other,False,True,False,experimental,True,Tex40,True,0.082,0.224,0.071,0.178,0.092,0.249,0.059,0.171,0.087,0.26,0.11,0.296,False
+Ccdc51,coiled-coil domain containing 51,Other / unassigned,other,True,True,False,experimental,False,Ccdc51,True,0.195,0.576,0.252,0.735,0.197,0.584,0.114,0.369,0.212,0.63,0.18,0.453,True
+Cftr,cystic fibrosis transmembrane conductance regulator,Other / unassigned,other,True,False,False,experimental,True,Cftr,True,0.483,0.8,0.224,0.23,0.467,0.608,0.703,1.775,0.582,0.7,0.692,1.41,True
+Chrm5,"cholinergic receptor, muscarinic 5",Other / unassigned,other,True,False,False,computational,True,Chrm5,True,0.097,0.122,0.13,0.167,0.075,0.089,0.107,0.154,0.098,0.121,0.11,0.117,False
+Clca1,chloride channel accessory 1,Other / unassigned,other,True,False,False,computational,True,Clca1,True,0.006,0.009,0.005,0.011,0.003,0.005,0.008,0.012,0.011,0.015,0.023,0.026,False
+Clca2,chloride channel accessory 2,Other / unassigned,other,True,False,False,experimental,True,Clca2,True,0.01,0.014,0.008,0.008,0.012,0.016,0.014,0.022,0.005,0.006,0.006,0.007,False
+Clca3a1,chloride channel accessory 3A1,Other / unassigned,other,True,False,False,experimental,True,Clca3a1,True,0.09,0.155,0.071,0.077,0.119,0.248,0.049,0.052,0.084,0.127,0.099,0.141,False
+Clca3a2,chloride channel accessory 3A2,Other / unassigned,other,True,False,False,computational,True,Clca3a2,True,0.025,0.055,0.008,0.017,0.048,0.103,0.002,0.003,0.008,0.019,0.035,0.06,False
+Clca3b,chloride channel accessory 3B,Other / unassigned,other,True,False,False,computational,True,Clca3b,True,0.082,0.066,0.083,0.064,0.077,0.066,0.085,0.064,0.087,0.067,0.093,0.076,False
+Clca4a,chloride channel accessory 4A,Other / unassigned,other,True,False,False,experimental,True,Clca4a,True,0.007,0.011,0.009,0.011,0.007,0.009,0.008,0.017,0.0,0.0,0.006,0.005,False
+Clca4b,chloride channel accessory 4B,Other / unassigned,other,True,False,False,computational,True,Clca4b,True,0.039,0.033,0.031,0.029,0.045,0.04,0.032,0.025,0.041,0.032,0.035,0.023,False
+Cnih2,cornichon family AMPA receptor auxiliary protein 2,Other / unassigned,other,False,True,False,computational,True,Cnih2,True,0.861,3.446,0.769,2.735,0.914,3.691,0.807,3.363,0.894,3.867,0.965,3.96,True
+Cnih3,cornichon family AMPA receptor auxiliary protein 3,Other / unassigned,other,False,True,False,computational,True,Cnih3,True,0.506,1.588,0.476,1.425,0.55,1.78,0.358,0.937,0.543,1.854,0.733,2.439,True
+Cntnap2,contactin associated protein-like 2,Other / unassigned,other,False,True,False,experimental,True,Cntnap2,True,1.0,8.012,1.0,8.277,0.999,8.075,1.0,7.791,1.0,7.937,1.0,7.548,True
+Cpt1c,carnitine palmitoyltransferase 1c,Other / unassigned,other,False,True,False,experimental,True,Cpt1c,True,0.907,3.851,0.907,3.771,0.936,4.025,0.82,3.363,0.935,4.179,0.965,4.085,True
+Cttn,cortactin,Other / unassigned,other,False,True,False,experimental,True,Cttn,True,0.877,3.609,0.908,3.817,0.904,3.658,0.796,3.299,0.815,3.353,0.942,3.967,True
+Dlg2,discs large MAGUK scaffold protein 2,Other / unassigned,other,False,True,False,computational,True,Dlg2,True,0.999,7.949,0.997,7.831,1.0,8.185,1.0,8.078,1.0,7.302,1.0,7.311,True
+Dlg3,discs large MAGUK scaffold protein 3,Other / unassigned,other,False,True,False,experimental,True,Dlg3,True,0.833,3.111,0.855,3.088,0.837,3.111,0.802,3.079,0.815,3.224,0.86,3.138,True
+Dlg4,discs large MAGUK scaffold protein 4,Other / unassigned,other,False,True,False,experimental,True,Dlg4,True,0.933,3.369,0.932,3.291,0.964,3.594,0.86,2.864,0.927,3.476,0.959,3.494,True
+Efcab9,EF-hand calcium binding domain 9,Other / unassigned,other,False,True,False,experimental,True,Efcab9,True,0.08,0.172,0.089,0.192,0.083,0.18,0.055,0.103,0.095,0.239,0.052,0.11,False
+Eps8,epidermal growth factor receptor pathway substrate 8,Other / unassigned,other,False,True,False,experimental,True,Eps8,True,0.56,2.179,0.571,2.127,0.419,1.373,0.632,2.523,0.799,3.457,0.965,5.346,True
+Faim2,Fas apoptotic inhibitory molecule 2,Other / unassigned,other,True,False,False,computational,True,Faim2,True,0.974,4.715,0.958,4.171,0.981,4.825,0.97,4.982,0.984,4.893,0.971,4.683,True
+Fkbp1a,FK506 binding protein 1a,Other / unassigned,other,False,True,False,computational,True,Fkbp1a,True,0.964,4.819,0.98,4.804,0.963,4.731,0.935,4.812,0.967,5.044,0.994,5.138,True
+Fkbp1b,FK506 binding protein 1b,Other / unassigned,other,False,True,False,experimental,False,Fkbp1b,True,0.437,1.613,0.474,1.716,0.476,1.764,0.339,1.319,0.304,1.118,0.547,1.918,True
+Fxyd4,FXYD domain-containing ion transport regulator 4,Other / unassigned,other,True,False,False,computational,True,Fxyd4,True,0.251,0.586,0.318,0.758,0.283,0.65,0.142,0.327,0.209,0.517,0.203,0.467,True
+Ghitm,growth hormone inducible transmembrane protein,Other / unassigned,other,True,False,False,computational,False,Ghitm,True,0.952,4.909,0.986,5.279,0.965,4.911,0.91,4.659,0.905,4.605,0.959,4.797,True
+Gphr,golgi pH regulator,Other / unassigned,other,True,False,False,computational,False,Gpr89,True,0.638,2.311,0.659,2.346,0.691,2.528,0.492,1.822,0.636,2.318,0.657,2.232,True
+Gpm6a,glycoprotein m6a,Other / unassigned,other,True,False,False,computational,True,Gpm6a,True,0.999,6.433,1.0,5.807,0.999,6.656,1.0,6.61,1.0,6.366,0.994,6.691,True
+Grina,"glutamate receptor, ionotropic, N-methyl D-aspartate-associated protein 1 (glutamate binding)",Other / unassigned,other,True,False,False,computational,False,Grina,True,0.993,5.371,0.996,5.217,0.997,5.467,0.977,5.303,0.995,5.427,1.0,5.33,True
+Grm7,"glutamate receptor, metabotropic 7",Other / unassigned,other,True,False,False,experimental,True,Grm7,True,0.973,5.712,0.942,4.154,0.997,6.805,0.989,6.738,0.918,3.366,0.93,3.949,True
+Hspa2,heat shock protein 2,Other / unassigned,other,False,True,False,experimental,True,Hspa2,True,0.279,0.919,0.283,0.909,0.242,0.768,0.251,0.833,0.408,1.494,0.401,1.363,True
+Htr1b,5-hydroxytryptamine (serotonin) receptor 1B,Other / unassigned,other,True,False,False,computational,True,Htr1b,True,0.021,0.049,0.031,0.078,0.014,0.032,0.0,0.0,0.082,0.184,0.0,0.0,False
+Lrg1,leucine-rich alpha-2-glycoprotein 1,Other / unassigned,other,True,True,False,computational,True,Lrg1,True,0.035,0.086,0.03,0.067,0.032,0.073,0.033,0.101,0.046,0.121,0.07,0.159,False
+Lrrc26,leucine rich repeat containing 26,Other / unassigned,other,True,True,False,computational,True,Lrrc26,True,0.026,0.052,0.028,0.059,0.032,0.061,0.02,0.047,0.016,0.027,0.017,0.044,False
+Lrrc38,leucine rich repeat containing 38,Other / unassigned,other,True,True,False,computational,True,Lrrc38,True,0.263,0.913,0.633,2.405,0.163,0.494,0.256,0.889,0.052,0.059,0.029,0.057,True
+Lrrc52,leucine rich repeat containing 52,Other / unassigned,other,True,True,False,experimental,True,Lrrc52,True,0.007,0.009,0.008,0.02,0.005,0.007,0.009,0.006,0.011,0.009,0.0,0.0,False
+Lrrc55,leucine rich repeat containing 55,Other / unassigned,other,True,True,False,computational,True,Lrrc55,True,0.104,0.278,0.077,0.206,0.111,0.307,0.055,0.132,0.16,0.415,0.233,0.641,True
+Lrrtm4,leucine rich repeat transmembrane neuronal 4,Other / unassigned,other,False,True,False,experimental,True,Lrrtm4,True,0.966,6.335,0.949,6.428,0.956,5.944,0.997,7.239,0.976,5.756,1.0,7.282,True
+Mfsd8,major facilitator superfamily domain containing 8,Other / unassigned,other,True,False,False,experimental,False,Mfsd8,True,0.477,1.578,0.469,1.533,0.507,1.647,0.352,1.212,0.562,1.973,0.57,1.863,True
+Nalf2,NALCN channel auxiliary factor 2,Other / unassigned,other,True,False,False,computational,True,Tmem28,True,0.105,0.265,0.132,0.327,0.099,0.252,0.084,0.2,0.103,0.312,0.105,0.264,True
+Ncs1,neuronal calcium sensor 1,Other / unassigned,other,True,False,False,computational,True,Ncs1,True,0.923,3.401,0.965,3.73,0.949,3.466,0.84,3.059,0.853,2.936,0.977,3.65,True
+Nmur2,neuromedin U receptor 2,Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+Nrn1,neuritin 1,Other / unassigned,other,False,True,False,experimental,True,Nrn1,True,0.232,0.729,0.237,0.693,0.199,0.596,0.259,0.922,0.247,0.783,0.291,0.966,True
+Oca2,oculocutaneous albinism II,Other / unassigned,other,True,False,False,computational,False,Oca2,True,0.315,0.367,0.328,0.376,0.314,0.382,0.314,0.312,0.321,0.406,0.262,0.325,True
+Olfm1,olfactomedin 1,Other / unassigned,other,False,True,False,experimental,True,Olfm1,True,0.982,5.334,0.995,5.39,0.963,4.656,0.995,6.085,1.0,6.209,1.0,6.259,True
+Olfm2,olfactomedin 2,Other / unassigned,other,False,True,False,experimental,True,Olfm2,True,0.94,4.488,0.91,3.844,0.978,4.809,0.967,5.165,0.761,2.926,1.0,5.154,True
+Olfm3,olfactomedin 3,Other / unassigned,other,False,True,False,experimental,True,Olfm3,True,0.653,2.681,0.567,1.937,0.607,2.688,0.851,3.884,0.641,2.171,0.68,2.305,True
+Oprm1,"opioid receptor, mu 1",Other / unassigned,other,True,False,False,computational,True,Oprm1,True,0.42,1.451,0.181,0.416,0.602,2.234,0.324,1.114,0.489,1.604,0.116,0.164,True
+Ostm1,osteopetrosis associated transmembrane protein 1,Other / unassigned,other,False,True,False,computational,False,Ostm1,True,0.628,2.351,0.617,2.206,0.608,2.208,0.616,2.492,0.668,2.5,0.855,3.486,True
+Pacc1,proton activated chloride channel 1,Other / unassigned,other,True,False,False,experimental,True,Tmem206,True,0.53,1.457,0.561,1.501,0.538,1.487,0.479,1.37,0.478,1.292,0.605,1.625,True
+Pde4b,"phosphodiesterase 4B, cAMP specific",Other / unassigned,other,False,True,False,experimental,True,Pde4b,True,0.682,2.837,0.481,1.466,0.596,2.094,0.953,5.192,0.853,3.733,0.924,4.525,True
+Pde4d,"phosphodiesterase 4D, cAMP specific",Other / unassigned,other,False,True,False,experimental,True,Pde4d,True,0.999,6.147,1.0,6.261,0.999,5.949,1.0,6.713,0.997,5.561,1.0,6.574,True
+Pkd1,"polycystin 1, transient receptor potential channel interacting",Other / unassigned,other,True,True,False,experimental,True,Pkd1,True,0.924,3.673,0.967,4.123,0.946,3.803,0.817,2.827,0.935,3.84,0.942,3.623,True
+Pkd1l1,polycystic kidney disease 1 like 1,Other / unassigned,other,True,True,False,computational,True,Pkd1l1,True,0.099,0.108,0.084,0.087,0.105,0.114,0.094,0.097,0.111,0.131,0.105,0.12,False
+Pkd1l2,polycystic kidney disease 1 like 2,Other / unassigned,other,True,False,False,computational,False,Pkd1l2,True,0.105,0.13,0.118,0.144,0.101,0.137,0.107,0.121,0.09,0.088,0.11,0.138,True
+Pkd1l3,polycystic kidney disease 1 like 3,Other / unassigned,other,True,True,False,experimental,True,Pkd1l3,True,0.441,1.102,0.527,1.356,0.459,1.12,0.314,0.786,0.418,1.055,0.453,1.107,True
+Pkdrej,polycystin (PKD) family receptor for egg jelly,Other / unassigned,other,True,False,False,computational,True,Pkdrej,True,0.038,0.087,0.05,0.107,0.042,0.093,0.023,0.061,0.03,0.084,0.035,0.08,False
+Porcn,porcupine O-acyltransferase,Other / unassigned,other,False,True,False,experimental,True,Porcn,True,0.802,3.18,0.858,3.437,0.819,3.198,0.702,2.839,0.804,3.355,0.826,3.084,True
+Psen1,presenilin 1,Other / unassigned,other,True,False,False,computational,True,Psen1,True,0.814,3.187,0.832,3.253,0.824,3.191,0.74,2.933,0.829,3.256,0.895,3.685,True
+Ptk2b,PTK2 protein tyrosine kinase 2 beta,Other / unassigned,other,False,True,False,computational,True,Ptk2b,True,0.648,1.598,0.476,0.975,0.693,1.664,0.7,1.802,0.693,2.044,0.698,1.801,True
+Ptpa,protein phosphatase 2 protein activator,Other / unassigned,other,False,True,False,computational,False,Ppp2r4,True,0.891,3.211,0.931,3.43,0.911,3.241,0.819,2.932,0.834,2.988,0.936,3.385,True
+Rimbp2,RIMS binding protein 2,Other / unassigned,other,True,False,False,experimental,True,Rimbp2,True,0.918,3.991,0.975,4.551,0.968,4.151,0.74,2.494,0.992,5.856,0.738,1.897,True
+Sacm1l,SAC1 suppressor of actin mutations 1-like (yeast),Other / unassigned,other,False,True,False,experimental,True,Sacm1l,True,0.957,4.338,0.975,4.645,0.972,4.425,0.901,3.833,0.948,4.275,0.977,4.359,True
+Sec61a1,SEC61 translocon subunit alpha 1,Other / unassigned,other,True,False,False,computational,False,Sec61a1,True,0.8,3.25,0.797,3.147,0.858,3.527,0.671,2.739,0.755,3.064,0.884,3.627,True
+Sestd1,SEC14 and spectrin domains 1,Other / unassigned,other,False,True,False,computational,False,Sestd1,True,0.768,2.939,0.802,3.094,0.803,3.031,0.618,2.32,0.791,3.164,0.855,3.372,True
+Shisa6,shisa family member 6,Other / unassigned,other,False,True,False,experimental,True,Shisa6,True,0.577,2.141,0.181,0.227,0.782,3.12,0.795,3.347,0.258,0.523,0.366,0.823,True
+Shisa8,shisa family member 8,Other / unassigned,other,False,True,False,computational,True,Shisa8,True,0.193,0.676,0.232,0.754,0.037,0.086,0.534,2.084,0.035,0.093,0.355,1.148,True
+Shisa9,shisa family member 9,Other / unassigned,other,False,True,False,experimental,True,Shisa9,True,0.668,3.431,0.927,4.664,0.367,1.337,0.823,4.824,0.948,5.365,1.0,6.941,True
+Slc17a3,"solute carrier family 17 (sodium phosphate), member 3",Other / unassigned,other,True,False,False,computational,True,Slc17a3,True,0.004,0.005,0.003,0.004,0.004,0.004,0.003,0.002,0.003,0.002,0.023,0.042,False
+Slc17a6,"solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 6",Other / unassigned,other,True,False,False,computational,True,Slc17a6,True,0.064,0.113,0.066,0.112,0.053,0.093,0.055,0.106,0.103,0.176,0.07,0.11,False
+Slc17a7,"solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 7",Other / unassigned,other,True,False,False,experimental,True,Slc17a7,True,0.427,1.13,0.438,1.143,0.405,1.016,0.441,1.3,0.432,1.18,0.459,1.167,True
+Slc17a8,"solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 8",Other / unassigned,other,True,False,False,computational,True,Slc17a8,True,0.039,0.083,0.03,0.053,0.049,0.103,0.021,0.031,0.03,0.034,0.076,0.352,False
+Slc1a1,"solute carrier family 1 (neuronal/epithelial high affinity glutamate transporter, system Xag), member 1",Other / unassigned,other,True,False,False,experimental,True,Slc1a1,True,0.849,3.6,0.9,3.917,0.909,3.92,0.694,2.736,0.853,3.75,0.692,2.604,True
+Slc1a4,"solute carrier family 1 (glutamate/neutral amino acid transporter), member 4",Other / unassigned,other,True,False,False,computational,True,Slc1a4,True,0.834,3.378,0.861,3.475,0.884,3.603,0.728,2.949,0.726,2.765,0.884,3.813,True
+Slc1a7,"solute carrier family 1 (glutamate transporter), member 7",Other / unassigned,other,True,False,False,experimental,True,Slc1a7,True,0.133,0.126,0.13,0.106,0.138,0.121,0.128,0.174,0.163,0.138,0.087,0.075,True
+Slc24a1,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 1",Other / unassigned,other,True,False,False,computational,True,Slc24a1,True,0.066,0.148,0.056,0.124,0.082,0.193,0.052,0.105,0.062,0.139,0.041,0.075,False
+Slc24a2,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 2",Other / unassigned,other,True,False,False,experimental,True,Slc24a2,True,0.975,5.631,1.0,6.524,0.979,5.848,0.988,5.495,0.91,4.138,0.913,3.524,True
+Slc24a3,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 3",Other / unassigned,other,True,False,False,computational,True,Slc24a3,True,0.962,5.599,0.872,3.963,0.981,5.791,0.994,6.8,0.997,6.202,0.988,5.255,True
+Slc24a4,"solute carrier family 24 (sodium/potassium/calcium exchanger), member 4",Other / unassigned,other,True,False,False,computational,True,Slc24a4,True,0.13,0.346,0.054,0.078,0.186,0.578,0.067,0.094,0.168,0.438,0.099,0.159,True
+Slc24a5,"solute carrier family 24, member 5",Other / unassigned,other,True,False,False,computational,False,Slc24a5,True,0.289,0.785,0.315,0.853,0.334,0.902,0.189,0.525,0.253,0.692,0.285,0.741,True
+Slc26a11,"solute carrier family 26, member 11",Other / unassigned,other,True,False,False,experimental,True,Slc26a11,True,0.164,0.371,0.147,0.274,0.166,0.363,0.16,0.449,0.152,0.315,0.256,0.683,True
+Slc26a7,"solute carrier family 26, member 7",Other / unassigned,other,True,False,False,experimental,True,Slc26a7,True,0.06,0.086,0.071,0.085,0.057,0.087,0.053,0.064,0.06,0.132,0.081,0.085,False
+Slc26a8,"solute carrier family 26, member 8",Other / unassigned,other,True,False,False,computational,True,Slc26a8,True,0.378,0.802,0.413,0.861,0.399,0.884,0.262,0.446,0.473,1.139,0.297,0.561,True
+Slc26a9,"solute carrier family 26, member 9",Other / unassigned,other,True,False,False,experimental,True,Slc26a9,True,0.307,0.261,0.315,0.262,0.297,0.243,0.323,0.292,0.299,0.274,0.314,0.269,True
+Slc4a11,"solute carrier family 4, sodium bicarbonate transporter-like, member 11",Other / unassigned,other,True,False,False,computational,True,Slc4a11,True,0.084,0.189,0.081,0.175,0.1,0.22,0.035,0.087,0.09,0.254,0.122,0.25,False
+Slc5a3,"solute carrier family 5 (inositol transporters), member 3",Other / unassigned,other,False,True,False,experimental,True,Slc5a3,True,0.697,2.115,0.731,2.245,0.731,2.228,0.601,1.864,0.628,1.794,0.744,2.156,True
+Slc6a4,"solute carrier family 6 (neurotransmitter transporter, serotonin), member 4",Other / unassigned,other,True,False,False,computational,True,Slc6a4,True,0.038,0.061,0.042,0.066,0.041,0.067,0.024,0.035,0.043,0.065,0.047,0.062,False
+Slc7a11,"solute carrier family 7 (cationic amino acid transporter, y+ system), member 11",Other / unassigned,other,True,False,False,computational,True,Slc7a11,True,0.29,0.661,0.284,0.639,0.291,0.633,0.3,0.809,0.217,0.384,0.366,0.829,True
+Slc9c1,"solute carrier family 9, subfamily C (Na+-transporting carboxylic acid decarboxylase), member 1",Other / unassigned,other,True,False,False,computational,True,Slc9c1,True,0.03,0.037,0.033,0.038,0.03,0.037,0.021,0.024,0.038,0.046,0.041,0.07,False
+Slco6c1,"solute carrier organic anion transporter family, member 6c1",Other / unassigned,other,False,True,False,experimental,True,Slco6c1,True,0.059,0.069,0.068,0.082,0.059,0.076,0.052,0.046,0.041,0.049,0.087,0.079,False
+Smdt1,single-pass membrane protein with aspartate rich tail 1,Other / unassigned,other,False,True,False,computational,False,Smdt1,True,0.902,3.826,0.916,3.857,0.918,3.851,0.849,3.685,0.875,3.704,0.965,4.143,True
+Snap25,synaptosomal-associated protein 25,Other / unassigned,other,True,True,False,computational,True,Snap25,True,1.0,7.192,1.0,7.198,1.0,7.2,1.0,7.021,1.0,7.479,1.0,7.144,True
+Stac3,SH3 and cysteine rich domain 3,Other / unassigned,other,False,True,False,experimental,True,Stac3,True,0.228,0.605,0.325,0.957,0.228,0.545,0.181,0.556,0.103,0.214,0.221,0.553,True
+Sting1,stimulator of interferon response cGAMP interactor 1,Other / unassigned,other,True,False,False,experimental,True,Tmem173,True,0.055,0.179,0.058,0.175,0.059,0.195,0.037,0.107,0.046,0.17,0.087,0.24,False
+Stx1a,syntaxin 1A (brain),Other / unassigned,other,False,True,False,computational,True,Stx1a,True,0.727,2.569,0.689,2.34,0.738,2.528,0.717,2.683,0.696,2.539,0.895,3.464,True
+Stxbp5,syntaxin binding protein 5 (tomosyn),Other / unassigned,other,False,True,False,experimental,True,Stxbp5,True,0.972,4.768,0.974,4.618,0.984,4.995,0.942,4.379,0.965,4.73,0.994,5.154,True
+Sumo1,small ubiquitin-like modifier 1,Other / unassigned,other,False,True,False,computational,True,Sumo1,True,0.941,3.855,0.967,4.017,0.961,3.921,0.88,3.536,0.91,3.76,0.959,3.947,True
+Tmbim1,transmembrane BAX inhibitor motif containing 1,Other / unassigned,other,True,False,False,computational,False,Tmbim1,True,0.18,0.477,0.201,0.449,0.191,0.521,0.14,0.429,0.136,0.356,0.233,0.585,True
+Tmbim4,transmembrane BAX inhibitor motif containing 4,Other / unassigned,other,True,False,False,computational,False,Tmbim4,True,0.736,2.875,0.785,3.033,0.756,2.898,0.696,2.905,0.595,2.289,0.808,3.082,True
+Tmbim6,transmembrane BAX inhibitor motif containing 6,Other / unassigned,other,True,False,False,computational,False,Tmbim6,True,0.926,3.076,0.921,2.935,0.932,3.094,0.903,3.085,0.932,3.114,0.977,3.312,True
+Tmbim7,transmembrane BAX inhibitor motif containing 7,Other / unassigned,other,True,False,False,computational,False,Tmbim7,True,0.035,0.073,0.045,0.103,0.039,0.072,0.018,0.028,0.024,0.057,0.052,0.137,False
+Tmco1,transmembrane and coiled-coil domains 1,Other / unassigned,other,True,False,False,computational,False,Tmco1,True,0.734,2.53,0.763,2.619,0.75,2.554,0.665,2.341,0.666,2.245,0.808,2.99,True
+Tmem109,transmembrane protein 109,Other / unassigned,other,True,False,False,computational,False,Tmem109,True,0.581,2.041,0.607,2.093,0.601,2.079,0.539,1.963,0.541,1.995,0.576,1.992,True
+Tmem120a,transmembrane protein 120A,Other / unassigned,other,True,False,False,experimental,True,Tmem120a,True,0.541,1.82,0.641,2.19,0.57,1.891,0.327,1.103,0.587,2.07,0.564,1.856,True
+Tmem249,transmembrane protein 249,Other / unassigned,other,False,True,False,experimental,True,Gm8140,True,0.01,0.022,0.013,0.028,0.009,0.021,0.011,0.021,0.005,0.01,0.012,0.037,False
+Tmem262,transmembrane protein 262,Other / unassigned,other,False,True,False,experimental,True,BC048609,True,0.023,0.047,0.026,0.061,0.026,0.052,0.021,0.036,0.011,0.024,0.017,0.027,False
+Tmem37,transmembrane protein 37,Other / unassigned,other,True,False,False,computational,False,Tmem37,True,0.033,0.112,0.039,0.124,0.032,0.108,0.03,0.118,0.019,0.064,0.035,0.109,False
+Tmem43,transmembrane protein 43,Other / unassigned,other,True,False,False,computational,True,Tmem43,True,0.51,1.914,0.541,1.972,0.573,2.171,0.35,1.387,0.473,1.771,0.5,1.731,True
+Tomm40,translocase of outer mitochondrial membrane 40,Other / unassigned,other,True,False,False,computational,False,Tomm40,True,0.913,3.822,0.972,4.319,0.922,3.772,0.82,3.285,0.908,3.962,0.93,3.83,True
+Tpte,transmembrane phosphatase with tensin homology,Other / unassigned,other,True,False,False,computational,False,Tpte,True,0.164,0.155,0.174,0.161,0.154,0.14,0.161,0.164,0.19,0.2,0.157,0.127,True
+Trdn,triadin,Other / unassigned,other,False,True,False,computational,True,Trdn,True,0.227,0.287,0.219,0.268,0.219,0.27,0.23,0.288,0.25,0.353,0.285,0.388,True
+Tspoap1,TSPO associated protein 1,Other / unassigned,other,True,False,False,experimental,False,Bzrap1,True,0.957,4.026,0.982,4.438,0.967,4.015,0.919,3.767,0.929,3.782,0.971,3.889,True
+Vamp2,vesicle-associated membrane protein 2,Other / unassigned,other,False,True,False,computational,True,Vamp2,True,0.994,5.712,0.995,5.555,0.994,5.737,0.992,5.704,0.995,5.901,1.0,5.767,True
+Vwc2,von Willebrand factor C domain containing 2,Other / unassigned,other,False,True,False,experimental,True,Vwc2,True,0.71,3.314,0.925,4.881,0.684,2.982,0.594,2.789,0.511,2.036,0.89,4.245,True
+Vwc2l,von Willebrand factor C domain-containing protein 2-like,Other / unassigned,other,False,True,False,experimental,True,Vwc2l,True,0.283,1.0,0.125,0.209,0.232,0.655,0.556,2.644,0.158,0.298,0.587,2.283,True
+cav1.1-alpha-2/delta-1-beta1-gamma1_mouse,"Cav1.1 voltage-gated calcium channel complex, CACNA2D1-CACNB1-CACNG1 variant",Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+cav1.2-alpha-2/delta-1-beta2_mouse,"Cav1.2 voltage-gated calcium channel complex, CACNA2D1-CACNB2 variant",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+chrna1-chrne_mouse,"Muscle-type nicotinic acetylcholine receptor complex, alpha1-beta1-delta-epsilon",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+chrna1-chrng_mouse,"Muscle-type nicotinic acetylcholine receptor complex, alpha1-beta1-delta-gamma",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+chrna3-chrna6-chrnb2-chrnb3_mouse,"Neuronal nicotinic acetylcholine receptor complex, alpha3-alpha6-beta2-beta3",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+chrna3-chrna6-chrnb4_mouse,"Neuronal nicotinic acetylcholine receptor complex, alpha3-alpha6-beta4",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+chrna4-chrna5-chrnb2_mouse,"Neuronal nicotinic acetylcholine receptor complex, alpha4-alpha5-beta2",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+chrna7-beta2_mouse,"Neuronal nicotinic acetylcholine receptor complex, alpha7-beta2",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+chrna7_mouse,"Neuronal nicotinic acetylcholine receptor complex, alpha7",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+chrna9-chrna10_mouse,"Neuronal nicotinic acetylcholine receptor complex, alpha9-alpha10",Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+gabar_a4_b2_d_mouse,"GABA-A receptor, alpha4-beta2-delta",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+gabar_a6_b2_delta_mouse,"GABA-A receptor, alpha6-beta2-delta",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+gabar_a6_b3_delta_mouse,"GABA-A receptor, alpha6-beta3-delta",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+gabar_a6_b3_g2_mouse,"GABA-A receptor, alpha6-beta3-gamma2",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+glun1-glun2ab_mouse,"NMDA receptor complex, GluN1-GluN2A-GluN2B",Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+glun1-glun2b_mouse,"NMDA receptor complex, GluN1-GluN2B",Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+glun1-glun2c_mouse,"NMDA receptor complex, GluN1-GluN2C",Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+htr3a-pentamer_mouse,5-hydroxytryptamine-3A receptor complex,Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+kcnd3-kcnip1_mouse,Kv4.3-KChIP1 channel complex,Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+kcnj11-sur1_mouse,"Inward rectifying potassium channel complex, Kir6.2-SUR1",Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+kcnj3-kcnj5_mouse,I(KACh) inward rectifier potassium channel complex,Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+kvlqt1-mink_mouse,KCNQ1-KCNE1 I(Ks) channel complex,Other / unassigned,other,True,False,False,computational,False,,False,,,,,,,,,,,,,False
+mABCC9/iso:1,ATP-binding cassette sub-family C member 9 isoform 1 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mANO7/iso:1,anoctamin-7 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+mANO7/iso:2,anoctamin-7 isoform 2 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mASIC1/iso:1,acid-sensing ion channel 1 isoform 1 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mBEST3/iso:m1,bestrophin-3 isoform m1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mBEST3/iso:m2,bestrophin-3 isoform m2 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mCLCN3/iso:m5,H(+)/Cl(-) exchange transporter 3 isoform m5 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mGLRA3/iso:1,glycine receptor subunit alpha-3 isoform Alpha-3L (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mGRIK2/iso:2,"glutamate receptor ionotropic, kainate 2 isoform 2 (mouse)",Other / unassigned,other,True,True,False,experimental,True,,False,,,,,,,,,,,,,False
+mGRIN1/iso:1,"glutamate receptor ionotropic, NMDA 1 isoform long (mouse)",Other / unassigned,other,True,True,False,experimental,True,,False,,,,,,,,,,,,,False
+mHTR3A/iso:m5-HT3R-A,5-hydroxytryptamine receptor 3A isoform m5-HT3R-A (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mKCNA5/iso:1,potassium voltage-gated channel subfamily A member 5 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mKCNA5/iso:2,potassium voltage-gated channel subfamily A member 5 isoform 2 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mKCNA5/iso:3,potassium voltage-gated channel subfamily A member 5 isoform 3 (mouse),Other / unassigned,other,True,True,False,computational,True,,False,,,,,,,,,,,,,False
+mKCND3/iso:1,potassium voltage-gated channel subfamily D member 3 isoform 1 (mouse),Other / unassigned,other,True,True,False,experimental,True,,False,,,,,,,,,,,,,False
+mKCNH2/iso:A,voltage-gated inwardly rectifying potassium channel KCNH2 isoform A (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mKCNJ13/iso:1,inward rectifier potassium channel 13 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mKCNJ6/iso:mGIRK2-1,G protein-activated inward rectifier potassium channel 2 isoform mGIRK2-1 (mouse),Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+mKCNJ6/iso:mGIRK2B,G protein-activated inward rectifier potassium channel 2 isoform mGIRK2B (mouse),Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+mKCNJ6/iso:mGIRK2D,G protein-activated inward rectifier potassium channel 2 isoform mGIRK2D (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mKCNK2/iso:2,potassium channel subfamily K member 2 isoform 2 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mKCNMA1/iso:1,calcium-activated potassium channel subunit alpha-1 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+mKCNMA1/iso:4,calcium-activated potassium channel subunit alpha-1 isoform 4 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mKCNN2/iso:1,small conductance calcium-activated potassium channel protein 2 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mMICU1/iso:m3,"calcium uptake protein 1, mitochondrial isoform m3 (mouse)",Other / unassigned,other,False,True,False,computational,False,,False,,,,,,,,,,,,,False
+mPIEZO1/iso:1,piezo-type mechanosensitive ion channel component 1 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mPIEZO2/iso:m1,piezo-type mechanosensitive ion channel component 2 isoform m1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mScn5a/iso:1,sodium channel protein type 5 subunit alpha isoform 1 (mouse),Other / unassigned,other,True,True,False,experimental,True,,False,,,,,,,,,,,,,False
+mTMEM63B/iso:1,CSC1-like protein 2 isoform 1 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mTRPC4/iso:Alpha,short transient receptor potential channel 4 isoform alpha (mouse),Other / unassigned,other,True,True,False,experimental,True,,False,,,,,,,,,,,,,False
+mTRPM3/iso:m8,transient receptor potential cation channel subfamily M member 3 isoform m8 (mouse),Other / unassigned,other,True,False,False,computational,True,,False,,,,,,,,,,,,,False
+mTRPV1/iso:1,transient receptor potential cation channel subfamily V member 1 isoform 1 (mouse),Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+mTrpc2/iso:4,short transient receptor potential channel 2 isoform 4 (mouse),Other / unassigned,other,True,True,False,computational,True,,False,,,,,,,,,,,,,False
+mt-Atp6,mitochondrially encoded ATP synthase 6,Other / unassigned,other,True,True,False,computational,False,,False,,,,,,,,,,,,,False
+mt-Atp8,mitochondrially encoded ATP synthase 8,Other / unassigned,other,True,True,False,computational,False,,False,,,,,,,,,,,,,False
+ryr1_mouse-1,Ryanodine 1 complex,Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+ryr2_mouse-1,Ryanodine 2 complex,Other / unassigned,other,True,False,False,experimental,False,,False,,,,,,,,,,,,,False
+scnn1abg_mouse,"Amiloride-sensitive sodium channel complex, alpha-beta-gamma",Other / unassigned,other,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+P2rx1,"purinergic receptor P2X, ligand-gated ion channel, 1",P2X (ATP-gated),pore,True,False,False,experimental,True,P2rx1,True,0.015,0.039,0.021,0.057,0.015,0.038,0.003,0.009,0.022,0.055,0.023,0.048,False
+P2rx2,"purinergic receptor P2X, ligand-gated ion channel, 2",P2X (ATP-gated),pore,True,False,False,experimental,True,P2rx2,True,0.023,0.077,0.003,0.007,0.042,0.141,0.012,0.045,0.0,0.0,0.017,0.065,False
+P2rx3,"purinergic receptor P2X, ligand-gated ion channel, 3",P2X (ATP-gated),pore,True,False,False,experimental,True,P2rx3,True,0.187,0.21,0.178,0.206,0.194,0.206,0.184,0.183,0.185,0.251,0.169,0.25,True
+P2rx4,"purinergic receptor P2X, ligand-gated ion channel 4",P2X (ATP-gated),pore,True,False,False,experimental,True,P2rx4,True,0.466,1.398,0.604,1.94,0.497,1.45,0.304,0.924,0.334,0.954,0.471,1.302,True
+P2rx5,"purinergic receptor P2X, ligand-gated ion channel, 5",P2X (ATP-gated),pore,True,False,False,experimental,True,P2rx5,True,0.065,0.181,0.076,0.213,0.057,0.152,0.072,0.232,0.035,0.089,0.105,0.251,False
+P2rx6,"purinergic receptor P2X, ligand-gated ion channel, 6",P2X (ATP-gated),pore,True,False,False,computational,True,P2rx6,True,0.11,0.318,0.106,0.281,0.115,0.323,0.091,0.317,0.128,0.359,0.081,0.219,True
+P2rx7,"purinergic receptor P2X, ligand-gated ion channel, 7",P2X (ATP-gated),pore,True,False,False,experimental,True,P2rx7,True,0.269,0.653,0.341,0.861,0.249,0.54,0.111,0.177,0.519,1.624,0.18,0.414,True
+Hvcn1,hydrogen voltage-gated channel 1,Proton,pore,True,False,False,experimental,True,Hvcn1,True,0.256,0.415,0.265,0.394,0.29,0.487,0.198,0.32,0.201,0.307,0.256,0.446,True
+Otop1,otopetrin 1,Proton,pore,True,False,False,experimental,True,Otop1,True,0.013,0.03,0.009,0.023,0.021,0.048,0.002,0.001,0.005,0.018,0.006,0.021,False
+Otop2,otopetrin 2,Proton,pore,True,False,False,experimental,True,Otop2,True,0.027,0.027,0.046,0.046,0.024,0.019,0.021,0.025,0.016,0.027,0.029,0.019,False
+Otop3,otopetrin 3,Proton,pore,True,False,False,experimental,True,Otop3,True,0.016,0.028,0.012,0.012,0.012,0.019,0.011,0.014,0.03,0.06,0.052,0.149,False
+Calhm1,calcium homeostasis modulator 1,Store-operated calcium,pore,True,False,False,experimental,True,Calhm1,True,0.006,0.013,0.009,0.015,0.008,0.019,0.002,0.002,0.003,0.013,0.0,0.0,False
+Calhm2,calcium homeostasis modulator family member 2,Store-operated calcium,pore,True,False,False,computational,True,Calhm2,True,0.039,0.085,0.046,0.098,0.045,0.103,0.012,0.024,0.054,0.105,0.023,0.058,False
+Calhm3,calcium homeostasis modulator 3,Store-operated calcium,pore,True,False,False,experimental,True,Calhm3,True,0.009,0.014,0.012,0.01,0.01,0.017,0.002,0.001,0.019,0.039,0.0,0.0,False
+Calhm4,calcium homeostasis modulator family member 4,Store-operated calcium,pore,True,False,False,computational,True,Fam26d,True,0.003,0.004,0.001,0.001,0.004,0.006,0.002,0.002,0.0,0.0,0.012,0.022,False
+Calhm5,calcium homeostasis modulator family member 5,Store-operated calcium,pore,True,False,False,computational,True,Fam26e,True,0.11,0.359,0.034,0.097,0.14,0.462,0.049,0.161,0.196,0.659,0.256,0.778,True
+Calhm6,calcium homeostasis modulator family member 6,Store-operated calcium,pore,True,False,False,computational,True,Fam26f,True,0.012,0.036,0.008,0.016,0.017,0.052,0.009,0.03,0.005,0.026,0.012,0.019,False
+Orai1,ORAI calcium release-activated calcium modulator 1,Store-operated calcium,pore,True,False,False,experimental,True,Orai1,True,0.32,0.869,0.349,0.906,0.323,0.858,0.262,0.784,0.253,0.671,0.512,1.483,True
+Orai2,ORAI calcium release-activated calcium modulator 2,Store-operated calcium,pore,True,False,False,computational,True,Orai2,True,0.438,1.272,0.569,1.735,0.405,1.141,0.367,1.083,0.329,0.946,0.616,1.691,True
+Orai3,ORAI calcium release-activated calcium modulator 3,Store-operated calcium,pore,True,False,False,computational,True,Orai3,True,0.221,0.686,0.207,0.562,0.247,0.78,0.148,0.464,0.277,0.932,0.233,0.728,True
+Stim1,stromal interaction molecule 1,Store-operated calcium,pore,True,False,False,computational,True,Stim1,True,0.907,3.53,0.917,3.512,0.94,3.723,0.817,3.003,0.886,3.491,0.977,4.096,True
+Stim2,stromal interaction molecule 2,Store-operated calcium,pore,True,False,False,computational,True,Stim2,True,0.744,2.684,0.632,1.999,0.834,3.182,0.726,2.72,0.644,2.126,0.738,2.451,True
+Mcoln1,mucolipin 1,TRP,pore,True,False,False,experimental,True,Mcoln1,True,0.74,3.014,0.779,3.154,0.8,3.255,0.565,2.331,0.715,2.981,0.779,3.104,True
+Mcoln2,mucolipin 2,TRP,pore,True,False,False,computational,True,Mcoln2,True,0.018,0.02,0.012,0.01,0.017,0.021,0.023,0.02,0.024,0.04,0.023,0.014,False
+Mcoln3,mucolipin 3,TRP,pore,True,False,False,experimental,True,Mcoln3,True,0.027,0.032,0.014,0.02,0.032,0.037,0.032,0.036,0.016,0.012,0.041,0.046,False
+Pkd2,"polycystin 2, transient receptor potential cation channel",TRP,pore,True,True,False,experimental,True,Pkd2,True,0.797,3.007,0.839,3.233,0.817,2.977,0.74,2.927,0.698,2.647,0.89,3.469,True
+Pkd2l1,polycystic kidney disease 2-like 1,TRP,pore,True,True,False,experimental,True,Pkd2l1,True,0.104,0.102,0.113,0.11,0.098,0.1,0.094,0.08,0.13,0.137,0.099,0.097,True
+Pkd2l2,polycystic kidney disease 2-like 2,TRP,pore,True,False,False,computational,False,Pkd2l2,True,0.348,0.871,0.404,1.069,0.365,0.87,0.247,0.663,0.302,0.743,0.413,1.018,True
+Trpa1,"transient receptor potential cation channel, subfamily A, member 1",TRP,pore,True,False,False,experimental,True,Trpa1,True,0.02,0.038,0.017,0.037,0.025,0.049,0.017,0.021,0.016,0.021,0.017,0.049,False
+Trpc1,"transient receptor potential cation channel, subfamily C, member 1",TRP,pore,True,True,False,experimental,True,Trpc1,True,0.85,3.379,0.887,3.68,0.893,3.551,0.703,2.673,0.84,3.39,0.878,3.229,True
+Trpc2,"transient receptor potential cation channel, subfamily C, member 2",TRP,pore,True,False,False,experimental,True,,False,,,,,,,,,,,,,False
+Trpc3,"transient receptor potential cation channel, subfamily C, member 3",TRP,pore,True,True,False,computational,True,Trpc3,True,0.36,1.339,0.754,3.118,0.107,0.311,0.443,1.599,0.443,1.545,0.308,0.998,True
+Trpc4,"transient receptor potential cation channel, subfamily C, member 4",TRP,pore,True,True,False,experimental,True,Trpc4,True,0.706,3.077,0.933,4.526,0.615,2.409,0.804,3.609,0.312,1.133,0.965,4.763,True
+Trpc5,"transient receptor potential cation channel, subfamily C, member 5",TRP,pore,True,True,False,experimental,True,Trpc5,True,0.483,1.648,0.249,0.391,0.484,1.646,0.397,1.109,0.962,4.732,0.779,2.726,True
+Trpc6,"transient receptor potential cation channel, subfamily C, member 6",TRP,pore,True,True,False,experimental,True,Trpc6,True,0.52,2.044,0.208,0.406,0.706,3.086,0.664,2.776,0.228,0.399,0.326,0.79,True
+Trpc7,"transient receptor potential cation channel, subfamily C, member 7",TRP,pore,True,True,False,experimental,True,Trpc7,True,0.223,0.693,0.118,0.251,0.1,0.217,0.298,1.002,0.747,2.825,0.424,1.284,True
+Trpm1,"transient receptor potential cation channel, subfamily M, member 1",TRP,pore,True,False,False,experimental,True,Trpm1,True,0.097,0.089,0.122,0.117,0.103,0.09,0.091,0.089,0.065,0.054,0.052,0.049,False
+Trpm2,"transient receptor potential cation channel, subfamily M, member 2",TRP,pore,True,False,False,experimental,True,Trpm2,True,0.656,1.987,0.848,2.996,0.655,1.845,0.457,1.254,0.693,2.172,0.517,1.277,True
+Trpm3,"transient receptor potential cation channel, subfamily M, member 3",TRP,pore,True,False,False,experimental,True,Trpm3,True,0.758,2.236,0.626,0.916,0.797,2.696,0.781,2.049,0.715,1.584,0.988,6.054,True
+Trpm4,"transient receptor potential cation channel, subfamily M, member 4",TRP,pore,True,True,False,experimental,True,Trpm4,True,0.563,1.212,0.637,1.568,0.574,1.233,0.438,0.787,0.557,1.201,0.605,1.108,True
+Trpm5,"transient receptor potential cation channel, subfamily M, member 5",TRP,pore,True,False,False,experimental,True,Trpm5,True,0.027,0.027,0.03,0.035,0.028,0.028,0.015,0.013,0.035,0.03,0.035,0.034,False
+Trpm6,"transient receptor potential cation channel, subfamily M, member 6",TRP,pore,True,False,False,experimental,True,Trpm6,True,0.118,0.156,0.138,0.194,0.111,0.152,0.093,0.116,0.139,0.182,0.134,0.129,True
+Trpm7,"transient receptor potential cation channel, subfamily M, member 7",TRP,pore,True,False,False,experimental,True,Trpm7,True,0.966,4.338,0.982,4.556,0.979,4.424,0.904,3.765,0.984,4.506,0.988,4.439,True
+Trpm8,"transient receptor potential cation channel, subfamily M, member 8",TRP,pore,True,False,False,experimental,True,Trpm8,True,0.039,0.063,0.035,0.055,0.046,0.08,0.032,0.034,0.033,0.072,0.047,0.052,False
+Trpv1,"transient receptor potential cation channel, subfamily V, member 1",TRP,pore,True,False,False,experimental,True,Trpv1,True,0.023,0.038,0.02,0.029,0.03,0.05,0.014,0.012,0.027,0.063,0.012,0.013,False
+Trpv2,"transient receptor potential cation channel, subfamily V, member 2",TRP,pore,True,False,False,experimental,True,Trpv2,True,0.548,1.857,0.374,1.111,0.599,2.002,0.56,2.029,0.565,1.982,0.791,2.908,True
+Trpv3,"transient receptor potential cation channel, subfamily V, member 3",TRP,pore,True,False,False,experimental,True,Trpv3,True,0.035,0.07,0.03,0.045,0.037,0.086,0.033,0.065,0.03,0.049,0.047,0.119,False
+Trpv4,"transient receptor potential cation channel, subfamily V, member 4",TRP,pore,True,False,False,experimental,True,Trpv4,True,0.062,0.077,0.06,0.075,0.071,0.094,0.062,0.072,0.035,0.045,0.029,0.027,False
+Trpv5,"transient receptor potential cation channel, subfamily V, member 5",TRP,pore,True,True,False,experimental,True,Trpv5,True,0.195,0.231,0.199,0.207,0.234,0.329,0.166,0.138,0.122,0.097,0.11,0.109,True
+Trpv6,"transient receptor potential cation channel, subfamily V, member 6",TRP,pore,True,True,False,experimental,True,Trpv6,True,0.23,0.671,0.258,0.712,0.365,1.103,0.032,0.063,0.082,0.231,0.012,0.01,True

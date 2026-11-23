@@ -1,0 +1,30 @@
+# Python 3.9. Exact versions of the environment that produced the paper's results.
+# Some pins are old on purpose: allensdk 2.15 (pulled in by ipfx) caps matplotlib < 3.4.3 and
+# statsmodels <= 0.13.0, and scanpy 1.9.1 is the last release that imports with matplotlib 3.4.
+numpy==1.23.5
+scipy==1.10.0
+pandas==1.5.3
+matplotlib==3.4.2
+seaborn==0.12.2
+scikit-learn==1.2.2
+statsmodels==0.13.0
+numba==0.56.4
+llvmlite==0.39.1
+umap-learn==0.5.7
+pynndescent==0.6.0
+igraph==0.10.8
+leidenalg==0.9.1
+networkx==3.1
+anndata==0.9.1
+scanpy==1.9.1
+natsort==8.4.0
+h5py==3.9.0
+pynwb==2.2.0
+hdmf==3.4.2
+ipfx==2.0.0
+allensdk==2.15.0
+argschema==3.0.1
+pydantic==1.10.10
+requests==2.32.5
+joblib==1.5.3
+threadpoolctl==3.7.0

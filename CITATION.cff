@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "ALPS: A Landscape of Patch-seq Spiking dynamics"
+type: software
+license: MIT
+authors:
+  # TODO: complete the author list and affiliations to match the paper.
+  - family-names: Martini
+    given-names: Lorenzo
+    affiliation: Politecnico di Torino
+preferred-citation:
+  type: conference-paper
+  title: "Same Type, Different Excitability: Dynamic Electrophysiological Features and Transcriptomes Reveal Intrinsic Excitability Regimes within Inhibitory Neuron Types"
+  authors:
+    - family-names: Martini
+      given-names: Lorenzo
+  # TODO: conference, year and DOI after acceptance.

@@ -1,0 +1,24 @@
+Bootstrap: docker
+From: python:3.9.21-slim-bookworm
+
+%labels
+    Description ALPS excitability-regimes pipeline (Python 3.9, pinned scientific stack)
+
+%files
+    requirements.txt /opt/alps/requirements.txt
+
+%post
+    set -eux
+    apt-get update
+    apt-get install -y --no-install-recommends build-essential libhdf5-dev pkg-config curl ca-certificates
+    pip install --no-cache-dir --upgrade "pip<24.1"
+    pip install --no-cache-dir -r /opt/alps/requirements.txt
+    python3 -c "import numpy, scipy, pandas, sklearn, statsmodels, umap, igraph, leidenalg, scanpy, anndata, pynwb, ipfx; print('imports OK')"
+    apt-get purge -y build-essential && apt-get autoremove -y && rm -rf /var/lib/apt/lists/*
+
+%environment
+    export LC_ALL=C.UTF-8 LANG=C.UTF-8
+    export PYTHON=python3
+
+%runscript
+    exec "$@"
