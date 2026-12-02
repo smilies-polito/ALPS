@@ -96,6 +96,7 @@ PARTITION=<your partition> bash workflow/slurm/submit_all.sh     # FROM=04 to st
 | 02 | `02_ramp_qc.sh` | QC of the ramp sweeps (nothing is moved or deleted) | `output/ephys/ramp_qc.csv` | 2 min |
 | 03 | `03_best_ramp.sh` | one ramp sweep per neuron (lowest current at the first spike) | `output/ephys/best_ramp_sweeps_per_neuron.csv` | 1 min |
 | 04 | `04_features.sh` | sweep choice (rheobase, rheo+40) and the dynamic features | `output/dynamics/full/features_*.csv`, `selection.csv`, `spikes.csv` | 5 min |
+| 04b | `04b_passive.sh` | passive properties from the hyperpolarising steps; access resistance (bridge balance) from the NWB lab notebook | `output/ephys/passive_properties.csv` | 4 min |
 | 05 | `05_clustering.sh` | rank-Gauss, pruning, weighting, PCA, UMAP; Leiden at k = 3-7 | `output/dynamics/full/clusters/<signal>/` | 12 min |
 | 06 | `06_nss.sh` | first-spike (NSS) features of the ramp | `output/nss/PatchSeq_EP_features_mouse.csv` | 5 min |
 | 07 | `07_rna.sh` | AnnData, scanpy QC and clustering, DE between regimes inside each type | `output/rna/` | 10 min |
@@ -133,7 +134,7 @@ published regimes and the ion-channel gene list are tracked).
 | GO by regime and type (4.3-4.4) | `alps.analysis.cross_type` | `output/analysis/cross_type/go_*.csv` |
 | Agreement across types (4.4) | `alps.analysis.cross_type` | `output/analysis/cross_type/sign_agreement.csv`, `paper_numbers_cross_type.csv` |
 | A-type and other K subunits at threshold (4.3-4.4) | `alps.analysis.cross_type` | `output/analysis/cross_type/potassium_subunits_rheobase.csv` |
-| Signature retained inside t-types | `alps.analysis.retention` | `output/analysis/retention/retention.csv` |
+| Passive properties and access resistance across regimes (4.2-4.3, Conclusions) | `alps.ephys.passive`, `alps.analysis.passive_regimes` | `output/analysis/passive/` (`passive_by_regime.csv`, `passive_tests.csv`, `passive_pairs.csv`, maps and box plots) |
 | t-type distances, cross-check with Scala et al. (Conclusions) | `alps.analysis.scala` | `output/analysis/scala_check/rna_vs_ephys_distance.csv` |
 
 ## Reproducibility notes

@@ -9,7 +9,7 @@ FROM="${FROM:-00}"
 mkdir -p logs/slurm
 # stage : cpus : memory : time
 STAGES="00_download:4:8G:24:00:00 01_nwb_to_npz:32:64G:12:00:00 02_ramp_qc:32:32G:02:00:00
-03_best_ramp:32:32G:01:00:00 04_features:32:64G:04:00:00 05_clustering:16:64G:06:00:00
+03_best_ramp:32:32G:01:00:00 04_features:32:64G:04:00:00 04b_passive:32:64G:01:00:00 05_clustering:16:64G:06:00:00
 06_nss:32:32G:04:00:00 07_rna:16:96G:04:00:00 08_analysis:16:128G:12:00:00 09_figures:4:32G:01:00:00"
 dep=""
 for s in $STAGES; do
